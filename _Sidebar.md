@@ -1,7 +1,7 @@
 * [Inicio](https://github.com/mjungjohann/Ingefactura/wiki/Home)
 * [Integración](https://github.com/mjungjohann/Ingefactura/wiki/Integraci%C3%B3n)
 * [OnLine](https://github.com/mjungjohann/Ingefactura/wiki/Online)
-* [OffLine](https://github.com/mjungjohann/Integraciones/wiki/Offline)
+* [OffLine](https://github.com/mjungjohann/Ingefactura/wiki/Offline)
 * [Introducción WebService Rest](https://github.com/mjungjohann/Integraciones/wiki/WebService-Rest-Introducci%C3%B3n)
   * [POST Rest en java](https://github.com/mjungjohann/Integraciones/wiki/Rest-Post-java)
 * [Introducción WebService SOAP](https://github.com/mjungjohann/Integraciones/wiki/WebService-SOAP-Introducci%C3%B3n)
