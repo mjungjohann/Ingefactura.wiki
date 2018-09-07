@@ -1,5 +1,5 @@
 * [Inicio](https://github.com/mjungjohann/Ingefactura/wiki/Home)
-* [Inicio](https://github.com/mjungjohann/Ingefactura/wiki/Integracion)
+* [Integración](https://github.com/mjungjohann/Ingefactura/wiki/Integracion)
 * [OnLine](https://github.com/mjungjohann/Integraciones/wiki/OnLine)
 * [OffLine](https://github.com/mjungjohann/Integraciones/wiki/Offline)
 * [Introducción WebService Rest](https://github.com/mjungjohann/Integraciones/wiki/WebService-Rest-Introducci%C3%B3n)
