@@ -1,8 +1,5 @@
 ## Envio de archivo Post en Java
 
-Ademas del main es necesario el metodo que esta en la zona inferior.
-
-
 ````java
 package test;
 
