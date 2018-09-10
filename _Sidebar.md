@@ -5,8 +5,8 @@
 * [WebService SOAP](https://github.com/mjungjohann/Ingefactura/wiki/WebService-SOAP-Introducci%C3%B3n)
   * [POST SOAP en java](https://github.com/mjungjohann/Ingefactura/wiki/SOAP-POST-java)
 * [OffLine]()
-  * [Con archivos](https://github.com/mjungjohann/Ingefactura/wiki/BaseDatos)
-  * [Base de datos](https://github.com/mjungjohann/Ingefactura/wiki/BaseDatos)
+  * [Con Archívos](https://github.com/mjungjohann/Ingefactura/wiki/BaseDatos)
+  * [Con Base de Datos](https://github.com/mjungjohann/Ingefactura/wiki/BaseDatos)
 * [Tipos de Archivos](https://github.com/mjungjohann/Ingefactura/wiki/Formato-de-archivos)
 
 
