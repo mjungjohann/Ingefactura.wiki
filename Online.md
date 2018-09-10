@@ -7,10 +7,6 @@ Ingefactura ofrece 2 tipos de integración online:
 
 
 
-## Aplicación de Escritorio
-
-
-
 
 
  
