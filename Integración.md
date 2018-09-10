@@ -1,5 +1,5 @@
 # Integración
-Ingefactura ha puesto a disposición de la comunidad 2 modalidades de integración: [online](https://github.com/mjungjohann/Ingefactura/wiki/Online) (Conexión permanente a internet) y [offline](https://github.com/mjungjohann/Ingefactura/wiki/Offline) (Sin conexión permanente).
+Ingefactura ha puesto a disposición de la comunidad 2 modalidades de integración: online (Conexión permanente a internet) y offline (Sin conexión permanente).
 
 Dentro de la modalidad online se encuentran la conectividad por medio de 2 tipos de web Service: [Web Service REST](https://github.com/mjungjohann/Ingefactura/wiki/WebService-Rest-Introducci%C3%B3n) y [Web Service SOAP](https://github.com/mjungjohann/Ingefactura/wiki/WebService-SOAP-Introducci%C3%B3n).
 
