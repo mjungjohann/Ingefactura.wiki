@@ -3,4 +3,4 @@ Ingefactura ha puesto a disposici√≥n de la comunidad 2 modalidades de integraci√
 
 Dentro de la modalidad online se encuentran la conectividad por medio de 2 tipos de web Service: [Web Service REST](https://github.com/mjungjohann/Ingefactura/wiki/WebService-Rest-Introducci%C3%B3n) y [Web Service SOAP](https://github.com/mjungjohann/Ingefactura/wiki/WebService-SOAP-Introducci%C3%B3n).
 
-Dentro de la modalidad offline se encuentra el uso de archivos y por base de datos.
+Dentro de la modalidad offline se encuentra el uso de archivos y base de datos.
