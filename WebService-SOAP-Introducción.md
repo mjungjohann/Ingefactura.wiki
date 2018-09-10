@@ -13,7 +13,6 @@ Las peticiones son HTTPS SAOP. El web service al ser de tipo SOAP posee una ruta
 String url = "https://develop.ingefactura.cl/wsDte/igf?wsdl";
 ````
 
-1. ver ejemplo en [java](https://github.com/mjungjohann/Ingefactura/wiki/SOAP-POST-java).
 
 
 
