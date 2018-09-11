@@ -1,13 +1,11 @@
 * [Inicio](https://github.com/mjungjohann/Ingefactura/wiki/Home)
 * [Integración](https://github.com/mjungjohann/Ingefactura/wiki/Integraci%C3%B3n)
-* [OnLine](https://github.com/mjungjohann/Ingefactura/wiki/Online)
-* [WebService REST](https://github.com/mjungjohann/Ingefactura/wiki/WebService-Rest-Introducci%C3%B3n)
-  * [POST Rest en java](https://github.com/mjungjohann/Ingefactura/wiki/Rest-Post-java)
-* [WebService SOAP](https://github.com/mjungjohann/Ingefactura/wiki/WebService-SOAP-Introducci%C3%B3n)
-  * [POST SOAP en java](https://github.com/mjungjohann/Ingefactura/wiki/SOAP-POST-java)
-* [OffLine]()
+* [OffLine](https://github.com/mjungjohann/Ingefactura/wiki/OffLine)
   * [Con Archivos](https://github.com/mjungjohann/Ingefactura/wiki/Con-Archivos)
   * [Con Base de Datos](https://github.com/mjungjohann/Ingefactura/wiki/BaseDatos)
+* [OnLine](https://github.com/mjungjohann/Ingefactura/wiki/Online)
+  * [Ejemplo REST java](https://github.com/mjungjohann/Ingefactura/wiki/Rest-Post-java)
+  * [Ejemplo SOAP java](https://github.com/mjungjohann/Ingefactura/wiki/SOAP-POST-java)
 * [Tipos de Archivos](https://github.com/mjungjohann/Ingefactura/wiki/Formato-de-archivo)
 
 
