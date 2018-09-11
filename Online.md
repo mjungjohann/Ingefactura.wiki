@@ -12,5 +12,5 @@ Pro cada uno hay un ejemplo en cada uno de los lenguajes:
 ## SOAP
 
 * [Ejemplo Java SOAP](https://github.com/mjungjohann/Ingefactura/wiki/SOAP-POST-java)
-* [Ejemplo Java php](https://github.com/mjungjohann/Ingefactura/wiki/SOAP-Post-php)
+* [Ejemplo Php SOAP](https://github.com/mjungjohann/Ingefactura/wiki/SOAP-Post-php)
 
