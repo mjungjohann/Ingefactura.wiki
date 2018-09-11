@@ -7,6 +7,7 @@ Pro cada uno hay un ejemplo en cada uno de los lenguajes:
 ## REST
 
 * [Ejemplo Java REST](https://github.com/mjungjohann/Ingefactura/wiki/Rest-Post-java)
+* [Ejemplo PHP REST](https://github.com/mjungjohann/Ingefactura/wiki/REST-Post-PHP)
 
 ## SOAP
 
