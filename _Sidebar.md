@@ -7,7 +7,7 @@
 * [OffLine]()
   * [Con Archivos](https://github.com/mjungjohann/Ingefactura/wiki/Con-Archivos)
   * [Con Base de Datos](https://github.com/mjungjohann/Ingefactura/wiki/BaseDatos)
-* [Tipos de Archivos](https://github.com/mjungjohann/Ingefactura/wiki/Formato-de-archivos)
+* [Tipos de Archivos](https://github.com/mjungjohann/Ingefactura/wiki/Formato-de-archivo)
 
 
 
