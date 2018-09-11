@@ -1,5 +1,5 @@
 # Post en php 
-Al enviar el archivo xml debe ****enviarlo sin el header**** (<?xml version="1.0" encoding="ISO-8859-1" ?>)
+Al enviar el archivo xml debe ****enviarlo sin el header**** (xml version="1.0" encoding="ISO-8859-1" )
 
 ````php
 $url= "https://develop.ingefactura.cl/wsDte/igf?wsdl"; 
