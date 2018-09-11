@@ -7,6 +7,7 @@
   * [Ejemplo REST Java](https://github.com/mjungjohann/Ingefactura/wiki/Rest-Post-java)
   * [Ejemplo REST PHP](https://github.com/mjungjohann/Ingefactura/wiki/REST-Post-PHP)
   * [Ejemplo SOAP Java](https://github.com/mjungjohann/Ingefactura/wiki/SOAP-POST-java)
+  * [Ejemplo SOAP Php](https://github.com/mjungjohann/Ingefactura/wiki/SOAP-POST-java)
 * [Tipos de Archivos](https://github.com/mjungjohann/Ingefactura/wiki/Formato-de-archivo)
    * [Txt](https://github.com/mjungjohann/Ingefactura/wiki/Txt)
    * [Xml](https://github.com/mjungjohann/Ingefactura/wiki/Xml)
