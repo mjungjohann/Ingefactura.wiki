@@ -61,23 +61,28 @@ El siguiente txt sera explicado campo por campo desde izquierda a derecha. Los c
 
 ## Totales 
 
-****Porcentaje de descuento total:**** Indica el porcentaje de recargo(si corresponde), este campo es un recargo global el cual afectara a todo el documento.(Largo Max 18)
+****Porcentaje de descuento total:**** Siempre dejar valor en 0.(Dejar valor en 0)
 
-****Valor de descuento total:**** Indica el valor de recargo (si corresponde).(Largo Max 18)
+****Descuento Afecto:**** Suma de valores total de ítems afectos - descuentos globales + recargos globales (Asignados a ítems afectos).(Largo Max 18)
 
-****Porcentaje recargo total:****  Indica el porcentaje de recargo(Solo si corresponde).(Largo Max 6)
+****Porcentaje recargo total:**** Siempre dejar valor en 0.(Dejar valor en 0)
 
-****Valor recargo total:****  Indica el valor de recargo(Solo si corresponde).(Largo Max 18)
+****Valor recargo total:**** Siempre dejar valor en 0.(Dejar valor en 0)
 
-****Tasa de IVA:**** Este campo se llena con la tasa de impuesto agregado (IVA).(Largo Max 5)
+****Monto neto:**** Suma de valores total de ítems afectos -descuentos globales + recargos globales (Asignados a ítems afectos).(Largo Max 18)
+
+****Monto Exento:**** Suma de valores total de ítems no afectos o exentos -descuentos globales + recargos globales (Asignados a ítems exentos o no afectos).(Largo Max 18)
+
+****Tasa de IVA:**** Tasa de IVA.(Largo Max 5)
 
 ****IVA:****  En este campo va el valor del iva del documento, su valor deber ser entro 0 y 999.999.999.999.999.
 
-****Total:****  Es el valor total o bruto del documento, su valor debe sen entre 0 y 999.999.999.999.999 .
+****Monto total:**** Monto total del documento.(Largo Max 18)
 
-****Retención:**** Es el total de la suma de de las lineas de detalle.Los impuestos están establecidos por el estado de acuerdo al producto que se va a facturar.(Largo Max 5)
+****Retención:**** Siempre dejar valor en 0.(Dejar valor 0)
 
-****Impuestos específicos:**** Es el total de la suma de los impuestos asociados a las lineas de detalle.(Largo Max 18)
+****Total otros impuestos:**** Total de los impuesto. No cuenta el IVA.(Largo Max 18)
+
 
 ## Detalle
 
