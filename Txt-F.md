@@ -51,6 +51,8 @@
 48~58264
 
 ````
+El siguiente documento sera explicado desde la linea 1(No confundir con el primer numero de la izquierda).
+
 
 ****Línea 1:**** Tipo de documento.(Largo Max 3)
 
