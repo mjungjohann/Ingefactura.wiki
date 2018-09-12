@@ -170,6 +170,7 @@ La aplicación que leerá estos archivos cuenta con la posibilidad de poder leer
 6;402030;-> PALTA;0;1,000;700;0;700;INT1;;;
 7;402022;-> BERROS;0;1,000;500;0;500;INT1;;;
 ->BoletaDescRec<-
+;;;;;;
 ->Adicionales<-
 1;VTA RAPIDA ;
 2;TOTAL CONSUMO            $20.100;
