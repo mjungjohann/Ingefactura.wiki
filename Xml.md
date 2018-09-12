@@ -155,15 +155,37 @@ Al generar este tipo de documento usted tiene 2 opciones
 
 ****FchEmis:**** Campo con la fecha de emisión  del documento.(Largo Max 10)
 
+****IndNoRebaja**** Indicador no rebaja.(Largo Max 1)
+
+****IndServicio**** Indicador de Servicio.(Largo Max 1)
+
 ****TipoDespacho:**** indica si el documento es acompañado por bienes y si el despacho es por cuenta del vendedor o del comprador.(Largo Max 1)
 
 ****IndTraslado:**** Solo para guías de despacho,indica tipo de traslado de mercadería.(Largo Max 1)
 
-****Indicador Servicio:**** Se indica si la transacción corresponde a la prestación de un servicio.(Largo Max 1)
+****TpoImpresion****  Describe modalidad de Impresión de la representación impresa en formato normal o en formato Ticket(Largo Max 1)
+
+****MntBruto**** Indica si las líneas de detalle, descuentos y recargos se expresan en montos brutos.(Largo Max 1)
 
 ****FmaPago:**** Indica la forma de pago,Si este campo no existe se entenderá que tiene valor 2.(Largo Max 1)
 
 ****FmaPagExp:**** Campo Solo para nota crédito/ debito/ guía de despacho.(Largo Max 2)
+
+****FchCancel**** Fecha de cancelacion.(Largo Max 10)
+
+****MntCancel**** Monto cancelado.(Largo Max 18)
+
+****PeriodoDesde**** Periodo de facturación.(Largo Max 18)
+
+****PeriodoHasta**** Periodo de facturación.(Largo Max 18)
+
+****MedioPago**** Medio de pago.(Largo Max 2)
+
+****TipoCtaPago**** Tipo de cuenta de pago.(Largo Max 2)
+
+****NumCtaPago**** Cuenta de pago.(Largo Max 20)
+
+****BcoPago****  Banco de la cuenta.(Largo Max 40)
 
 ****FchVenc:****  Fecha de vencimiento, formato de fecha:  (AAAA-MM-DD).(Largo Max 10)
 
@@ -173,11 +195,11 @@ Al generar este tipo de documento usted tiene 2 opciones
 
 ****RUTEmisor:**** Rut del emisor del documento con guion y sin puntos.(Largo Max 10)
 
+****RznSocEmisor(Para Boletas)/RznSoc(Para facturas)**** Razón social.(Largo Max 100)
+
 ****GiroEmis(Para facturas)/GiroEmisor(Para boletas):**** Glosa indicando giro del emisor.(Largo Max 80)
 
 ****Acteco:**** Código de actividad económica del emisor del documento.
-
-****CdgSIISucur:**** Código numérico entregado por el SII, que identifica a cada sucursal.(Largo Max 9)
 
 ****DirOrigen:**** Dirección donde se emite el documento o de la dirección donde se despacha.(Largo Max 60)
 
@@ -185,6 +207,20 @@ Al generar este tipo de documento usted tiene 2 opciones
 
 ****CiudadOrigen:**** Ciudad donde se emite el documento, análogo a dirección origen.(Largo Max 20)
 
+****Telefono**** Telefono del emisor.(Largo Max 20)
+
+****CorreoEmisor**** Correo del emisor.(Largo Max 80)
+
+****CdgTraslado**** Código de traslado.(Largo Max 1)
+
+****FolioAut**** Folio Autorización.(Largo Max 5)
+
+****FchAut**** Fecha de autorización.(Largo Max 10)
+
+****Sucursal**** Nombre de la sucursal.(Largo Max 20)
+
+****CdgSIISucur**** Código de la sucursal.(Largo Max 20)
+ 
 ****CdgVendedor:**** Glosa con identificador del vendedor.(Largo Max 60)
 
 ****IdAdicEmisor:**** Solo para documentos utilizados en exportaciones.(Largo Max 20)
