@@ -104,15 +104,15 @@ El siguiente txt sera explicado campo por campo desde izquierda a derecha. Los c
 
 ****Valor Recargo:**** Este campo debe ser llenado con el valor de recargo.(Largo Max 18)
 
-****Valor Exento:**** Este campo debe ser llenado con el valor exento.(Largo Max 18)
+****Valor Exento:**** Campo no habilitado dejar vacío.
 
 ****Valor:****  En este campo debe ingresarse el valor del item.(Largo Max 18)
 
-****Tipo de Código:****  En este campo se escribe el código que la empresa utiliza en el producto que se esta indicando en la linea de detalle.(si no posee un tipo de código definido se debe utilizar por defecto el tipo INT1).(Largo Max 10)
+****Tipo de Código:****  Campo no habilitado dejar vacío.
 
 ****Unidad de medida:**** En este campo se debe ingresar la unidad de medida del producto,si no posee una unidad de medida definida se debe colar tipo UN.(Largo Max 4)
 
-****Descripción Larga:**** En este campo se puede describir o agregar observaciones en la linea de detalle con un Maximo de 1000 caracteres.(Largo Max 1000)
+****Descripción Larga:**** Campo no habilitado dejar vacío.
 
 ## ImpuestoRetencion
 
