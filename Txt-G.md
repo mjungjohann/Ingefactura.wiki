@@ -19,6 +19,8 @@
 SUP;
 SUPERVISOR;
 ;
+->DescRec<-
+;;;;;
 ->Adicionales<-
 1;;
 2;;
@@ -134,6 +136,17 @@ El siguiente txt sera explicado campo por campo desde izquierda a derecha. Los c
 ## Observacion
 
 ****Lineas de observación:****  En estos campos se pueden agregar 3 lineas donde se pueden colocar observaciones.
+
+## Descuentos o  recargos globales
+****Numero Linea de Recargo:**** Numero de la linea.(Largo Max 2)
+
+****Tipo de movimiento:**** Tipo de Movimiento D(descuento) o R(Recargo).(Largo Max 1)
+
+****Glosa:**** Especificación de descuento o recargo.(Largo Max 45)
+
+****Tipo de Valor:**** Porcentaje o Monto.(Largo Max 1)
+
+****Valor:**** Valor del descuento o recargo.(Largo Max 18)
 
 ## Adicionales
 
