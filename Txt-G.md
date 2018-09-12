@@ -244,7 +244,7 @@ La aplicación que leerá estos archivos cuenta con la posibilidad de poder leer
 
 ****Campo en Blanco**** **** El siguiente campo debe ir vacío (No quitar)****
 
-## BoletaDescRec
+## Boleta Descuentos o Recargos
 
 ****N° de Línea o N° Secuencia****  Número del ítem. Desde 1 a 20.(Largo Max 3)
 
