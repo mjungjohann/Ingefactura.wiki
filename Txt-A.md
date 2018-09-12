@@ -88,7 +88,7 @@ El siguiente txt sera explicado campo por campo desde izquierda a derecha. Los c
 
 ****Ciudad Comercial Receptor:**** Ciudad Receptor.(Largo Max 20)
 
-## Linea 4 (Datos de transporte)
+## Linea 4 (Datos de transporte)(No valido para Boleta)
 
 ****Patente:**** Patente del vehículo donde se transportara los productos.(Largo Max 8)
 
