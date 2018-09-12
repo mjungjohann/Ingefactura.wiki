@@ -116,23 +116,25 @@ El 43 esta reservado para detalles,cada detalle debe estar separado por el cará
 
 ****1**** Numero Línea detalle (desde 1, va en aumento).
 
-****2**** Descripción del ítem.(Largo Max 1000)
+****3**** Nombre del ítem.(Largo Max 80)
 
-****3**** Cantidad del ítem.(Largo Max 18)
+****4**** Descripción del ítem.(Largo Max 1000)
 
-****4**** Precio del ítem.(Largo Max 10)
+****5**** Cantidad del ítem.(Largo Max 18)
 
-****5**** Descuento del producto.(5)
+****7**** Precio del ítem.(Largo Max 10)
 
-****6**** Descuento del monto.(Largo Max 18)
+****8**** Descuento del producto.(5)
 
-****7**** Monto ítem.(Largo Max 18)
+****9**** Descuento del monto.(Largo Max 18)
 
-****8**** Tipo código.(Largo Max 10)
+****10**** Monto ítem.(Largo Max 18)
 
-****9**** Valor Código.(Largo Max 35)
+****14**** Tipo código.(Largo Max 10)
 
-****10**** código Impuesto adicional.(Largo Max 3)
+****15**** Valor Código.(Largo Max 35)
+
+****16**** código Impuesto adicional.(Largo Max 3)
 
 ##Linea Numero 47
 Con el numero 47 podrá agrega un correo de receptor. Al igual que en detalle después del carácter ~se ingresa el correo receptor
