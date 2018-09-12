@@ -247,7 +247,7 @@ La aplicación que leerá estos archivos cuenta con la posibilidad de poder leer
 ****Unidad de Medida:****  Glosa con unidad de medida.(Largo Max 4)
 
 
-****Campo en Blanco**** **** El siguiente campo debe ir vacío (No quitar)****
+****Campo en Blanco**** Dejar campo vacío.(Dejar vacio)
 
 ## Boleta Descuentos o Recargos
 
