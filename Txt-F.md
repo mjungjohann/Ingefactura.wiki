@@ -76,7 +76,7 @@
 
 ****Línea 12:****  Ciudad Origen.(Largo Max 20)
 
-****Desde la línea 13 a la 15:**** Sin Dato.
+****Desde la línea 13 a la 15:**** Sin Datos.
 
 ****Línea 16:**** Rut receptor.(Largo Max 10)
 
