@@ -42,7 +42,7 @@ INT1      7802225683234                       SELZ MINI QUESO BS 1X40X35 LEY    
 
 TREINTA Y UN MIL NOVECIENTOS SETENTA Y UN PESOS 00/100 M. N.
 
-Aegun guia despacho 0003
+Segun guia despacho 0003
 ````
 ## Fila 1 (ID Documento)
 
