@@ -205,6 +205,22 @@ La aplicación que leerá estos archivos cuenta con la posibilidad de poder leer
 
 ****Rut receptor**** Rut del Cliente Receptor de la Boleta. Con guión y dígito verificador.(Largo Max 10)
 
+## Totales Boleta
+ ****Monto neto:**** Sólo es válido si el campo Indicador Montos Netos tiene el valor 2.(Largo Max 18)
+
+ ****Monto exento:****  Suma de Valor por línea de detalle para Indicador Exención=1.(Largo Max 18) 
+
+ ****IVA:**** Sólo es válido si Indicador Montos Netos tiene el valor 2 y la boleta no es exenta.(Largo Max 18)
+
+ ****Monto total:**** Monto total de la boleta.(Largo Max 18)
+
+ ****Monto no facturable:**** Corresponde a la suma de montos de bienes o servicios con Indicador exención = 2.(Largo Max 18)
+ 
+ ****Total período:**** Monto Total + Monto no Facturable.(Largo Max 18)
+
+ ****Saldo anterior:**** Saldo Anterior. Se incluye sólo con fines de ilustrar con claridad el cobro.(Largo Max 18)
+
+ ****Valor a pagar:**** Valor Cobrado. (Largo Max 18)
 
 ## Boleta detalle
 
