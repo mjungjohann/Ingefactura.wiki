@@ -1,7 +1,7 @@
 # Archivo de texto G
 
 
-# Este ejemplo es para factura
+# Ejemplo factura
 
 ````java
 ->Encabezado<-
@@ -141,7 +141,7 @@ El siguiente txt sera explicado campo por campo desde izquierda a derecha. Los c
 La aplicación que leerá estos archivos cuenta con la posibilidad de poder leer 6 campos “adicionales” en el ->Encabezado<-, esto quiere decir que la cantidad de campos insertos en el ->Encabezado<- cambia de 12 a 18.En pocas palabras, si no queremos utilizar campos adicionales basta con que el ->Encabezado<- contenga los 12 campos requeridos; para el caso de utilizar los campos adicionales el ->Encabezado<- debe contener 18 campos, por lo que es obligatorio rellenar si no se indicará valor para ellos.
 
 
-# Este ejemplo es para boleta
+# Ejemplo boleta
 
 ````java
 ->Boleta<-
