@@ -106,7 +106,7 @@ Segun guia despacho 0003
 
 ****Tipo Código:**** Fila:5 ,Columna:1 ,Largo:10.
 
-****Valor Código:**** Fila:5 ,Columna: 11,Largo:35.
+****Valor Código:**** Fila:5 ,Columna: 11,Largo:45.
 
 ****Indicador de facturación/exención:**** Fila:5 ,Columna:46 ,Largo:1.
 
@@ -120,7 +120,9 @@ Segun guia despacho 0003
 
 ****Precio Item:**** Fila:5 ,Columna:159 ,Largo:18.
 
-****Descuento monto:**** Fila:5 ,Columna:182 ,Largo:18.
+****Descuento Porcentaje:**** Fila:5 ,Columna:177 ,Largo:5.
+
+****Descuento Monto:**** Fila:5, Columna:182, Largo 18.
 
 ****Monto Item:**** Fila:5 ,Columna:200 ,Largo:18.
 
