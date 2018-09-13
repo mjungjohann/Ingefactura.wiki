@@ -140,7 +140,7 @@ El siguiente txt sera explicado campo por campo desde izquierda a derecha. Los c
 
 ## linea 7
 
-****indicador de exención:**** En este campo va la exención, Ejemplo: 1,2,3,4,5,6.(Largo Max 4)
+****indicador de exención:**** En este campo va la exención.(Largo Max 1)
 
 ****Nombre del Ítem:**** Nombre del del producto.(Largo Max 80)
 
