@@ -205,6 +205,8 @@ La aplicación que leerá estos archivos cuenta con la posibilidad de poder leer
 
 ****Rut receptor**** Rut del Cliente Receptor de la Boleta. Con guión y dígito verificador.(Largo Max 10)
 
+****Razón social receptor**** Razon social del receptor.(Largo Max 100)
+
 ## Totales Boleta
  ****Monto neto:**** Sólo es válido si el campo Indicador Montos Netos tiene el valor 2.(Largo Max 18)
 
