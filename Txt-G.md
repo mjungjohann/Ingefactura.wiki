@@ -45,19 +45,19 @@ El siguiente txt sera explicado campo por campo desde izquierda a derecha. Los c
 
 ****Indicador de traslado:**** Este campo solo es valido para guías de despacho(si no lo es, se debe dejar con valor 0).(Largo Max 1)
 
-****Rut del cliente:**** Este campo es correspondiente al rut del cliente.(Largo Max 10)
+****Rut del receptor:**** Este campo es correspondiente al rut del cliente.(Largo Max 10)
 
-****Razón social del cliente:**** Este campo debe ir la razón social del cliente.(Largo Max 100)
+****Razón social del receptor:**** Este campo debe ir la razón social del cliente.(Largo Max 100)
 
-****Giro del cliente:**** Este campo se llena con el giro de la empresa.(Largo Max 80)
+****Giro del receptor:**** Este campo se llena con el giro de la empresa.(Largo Max 80)
 
-****Dirección del cliente:**** Este campo se llena con la dirección legal del cliente(registrada en el SII).(Largo Max 60)
+****Dirección del receptor:**** Este campo se llena con la dirección legal del cliente(registrada en el SII).(Largo Max 60)
 
-****Comuna del cliente:****  Este campo se llena con la comuna legal del cliente(Registrada en el SII).(Largo Max 20)
+****Comuna del receptor:****  Este campo se llena con la comuna legal del cliente(Registrada en el SII).(Largo Max 20)
 
-****Ciudad del cliente:****  Este campo se llena con la ciudad legal del cliente(Registrada en el SII).(Largo Max 20)
+****Ciudad del receptor:****  Este campo se llena con la ciudad legal del cliente(Registrada en el SII).(Largo Max 20)
 
-****Email del cliente:****  Este campo corresponde a la dirección de correo electrónico del cliente, a la cual sera enviado el documento electrónico después de que se genere.(Largo Max 80)
+****Email del receptor:****  Este campo corresponde a la dirección de correo electrónico del cliente, a la cual sera enviado el documento electrónico después de que se genere.(Largo Max 80)
 
 ## Totales 
 
