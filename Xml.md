@@ -223,8 +223,6 @@ Al generar este tipo de documento usted tiene 2 opciones
  
 ****CdgVendedor:**** Glosa con identificador del vendedor.(Largo Max 60)
 
-****IdAdicEmisor:**** Solo para documentos utilizados en exportaciones.(Largo Max 20)
-
 
 ## Fin tag Emisor
 
@@ -235,37 +233,50 @@ Al generar este tipo de documento usted tiene 2 opciones
 
 ## Tag Receptor
 
-****RutRecep:**** Rut del receptor sin puntos y con guión.(Largo Max 10)
+****RutRecep**** Rut del receptor sin puntos y con guión.(Largo Max 10)
 
-****RznSocRecep:**** Razón social del receptor.(Largo Max 100)
+****RznSocRecep**** Razón social del receptor.(Largo Max 100)
+
+****GiroRecep****  Glosa impresa indicando giro del receptor.(Largo Max 40)
+
+****Contacto**** Glosa con nombre y teléfono de contacto en empresa del receptor.(Largo Max 80)
+
+****DirRecep**** Dirección Legal del Receptor (registrada en el SII). En caso de documentos de exportación, corresponde a la dirección en el extranjero del Receptor.(Largo Max 70)
+
+****CmnaRecep**** Análogo a Dirección Receptor.(Largo Max 20)
+
+****CiudadRecep**** Análogo a Dirección receptor, Este campo es obligatoria para factura de exportación.(Largo Max 20)
+
+****CdgIntRecep**** Para identificación interna del Receptor, por ejemplo código del cliente, número de medidor, etc.(Largo Max 20)
+
+****NumId**** Corresponde al número o código de identificación personal del receptor extranjero, otorgado por la Administración tributaria extranjera u organismo Gubernamental competente. Se deben incluir guiones y dígitos verificadores.(Largo Max 20)
 
 #### Tag Extranjero
 
-****Nacionalidad:**** Nacionalidad del emisor extranjero.(Largo Max 3)
+****Nacionalidad**** Nacionalidad del emisor extranjero.(Largo Max 3)
 
 #### Fin tag Extranjero
+****IdAdicRecep**** Sólo para Documentos Exportación. Código de identificación adicional para uso libre. (Largo Max 20)
 
-****GiroRecep:****  Glosa impresa indicando giro del receptor.(Largo Max 40)
+****Contacto**** Glosa con nombre y teléfono de contacto en empresa del receptor.(Largo Max 80)
 
-****Contacto:**** Glosa con nombre y teléfono de contacto en empresa del receptor.(Largo Max 80)
+****CorreoRecep****  e-mail de contacto en empresa del receptor(Largo Max 80)
 
-****DirRecep:**** Dirección Legal del Receptor (registrada en el SII). En caso de documentos de exportación, corresponde a la dirección en el extranjero del Receptor.(Largo Max 70)
+****DirPostal**** Análogo a dirección Receptor.(Largo Max 70)
 
-****CmnaRecep:**** Análogo a Dirección Receptor.(Largo Max 20)
+****CmnaPostal**** Análogo a dirección Receptor.(Largo Max 20)
 
-****CiudadRecep:**** Análogo a Dirección receptor, Este campo es obligatoria para factura de exportación.(Largo Max 20)
+****CiudadPostal**** Análogo a Dirección Receptor.(Largo Max 20)
 
 ## Fin Tag receptor
-
-## Tag Rut Solicitante factura
-
-****RUTSolicita:**** : En casos de venta a público. Es obligatorio si es distinto de Rut receptor o Rut Receptor es persona jurídica. Con guión y dígito verificador.(Largo Max 10)
-
-## Fin rut solicitante factura
 
 ## Tag transporte
 
 ****Patente:****  Este campo es relevante si el tipo de despacho es 2 o 3.(Largo Max 8)
+
+****Patente**** Patente.(Largo Max 8)
+
+****RUTTrans**** Con guión y dígito verificador.(Largo Max 10)
 
 ### Tag Chofer
 
@@ -291,12 +302,64 @@ Al generar este tipo de documento usted tiene 2 opciones
 
 ****CodViaTransp:**** Corresponde a la vía de transporte por donde se envía la mercadería (aéreo,terrestre, marítimo, etc) al Extranjero.(Largo Max 2)
 
+****NombreTransp**** Corresponde al nombre o glosa de la nave transportista.(Largo Max 40)
+
+****RUTCiaTransp**** Para doctos. utilizados en exportación. Señale el Rol Unico Tributario (RUT) de la compañía transportista indicada.(Largo Max 10)
+
+****NomCiaTransp**** Nombre de la Cía. transportadora declarada en el DUS.(Largo Max 40)
+
+****IdAdicTransp**** Identificación adicional para uso libre.(Largo Max 20)
+
+****Booking**** Número de Booking o Reserva del operador.(Largo Max 20)
+
+****Operador**** Código de Operador.(Largo Max 20)
+
 ****CodPtoEmbarque:**** Indicar el Código del puerto de embarque según tabla publicada en www.aduana.cl En Guías: obligatorio sólo para Indicador tipo traslado = 8 y 9 En Facturas de Exportación: Obligatorio excepto cuando el “Indicador Servicio” = 4.(Largo Max 4)
+
+****IdAdicPtoEmb**** Identificación adicional para uso libre.(Largo Max 20) 
 
 ****CodPtoDesemb:**** Indicar el Código del puerto de Desembarque según tabla publicada en www.aduana.cl En Guías: obligatorio sólo para Indicador tipo traslado = 8 y 9 En Facturas de Exportación: Obligatorio excepto cuando el
 “Indicador Servicio” = 4.(Largo Max4)
 
+****IdAdicPtoDesemb**** Identificación adicional para uso libre.(Largo Max 20)
+
+****Tara**** (Largo Max 7)
+
+****CodUnidMedTara**** Indique la unidad de medida en la que se encuentra expresado la Tara.(Largo Max 2)
+
+****PesoBruto****  Señale con dos decimales, la sumatoria de los pesos brutos de todos los ítems del documento.(Largo Max 12)
+
+****CodUnidPesoBruto**** Indique la unidad de medida en la que se encuentra el peso bruto de la mercadería.(Largo Max 2)
+
 ****CodPaisRecep:**** Indicar el Código del país del receptor extranjero de la mercadería, según tabla Países aduana.(Largo Max 3)
+
+****PesoNeto**** Señale con dos decimales, la sumatoria del peso neto de todos los ítems del documento.(Largo Max 12)
+
+****CodUnidPesoNeto**** Indique la unidad de medida en la que se encuentra el peso neto de la mercadería.(Largo Max 12)
+
+****TotItems**** Indique el total de ítems del documento.(Largo Max 18)
+
+****TotBultos**** Señale la cantidad total de bultos que ampara el documento.(Largo Max 18)
+
+## Tag TipoBultos
+
+****CantBultos**** Señale la cantidad total de bultos de este tipo.(Largo Max 10)
+
+****Marcas**** Identificación de marcas, cuando es distinto de contenedor.(Largo Max 255)
+
+****IdContainer**** Este campo y los dos siguientes sólo se competan si el tipo de bulto es contenedor. Incluye guión y DV de contenedor.(Largo Max 25)
+
+****Sello**** Sello contenedor. Con digito verificador.(Largo Max 20)
+
+****EmisorSello**** Nombre del emisor del sello.(Largo Max 70)
+
+## Fin Tag TipoBultos
+
+****MntFlete**** Monto del flete según moneda de venta.(Largo Max 18)
+
+****MntSeguro**** Monto del seguro, según moneda de venta.(Largo Max 18)
+
+****CodPaisRecep**** Análogo Dirección Receptor.(Largo Max 3)
 
 ****CodPaisDestin:****  Indicar el Código del país del receptor extranjero de la mercadería, según tabla publicada en www.aduana.cl.(Largo Max 3) 
 
@@ -304,15 +367,26 @@ Al generar este tipo de documento usted tiene 2 opciones
 
 ## Fin tag Transporte
 
+
 ## Tag Totales
+
+****TpoMoneda**** Moneda en que se registra la transacción de exportación.(Largo Max 15) 
 
 ****MntNeto:**** Suma de valores total de ítems no afectos o exentos -descuentos globales + recargos globales (Asignados a ítems exentos o no afectos).(Largo Max 18)
 
 ****MntExe:**** Suma de valores total de ítems no afectos o exentos -descuentos globales + recargos globales(Asignados a ítems exentos o no afectos).(Largo Max 18)
 
+****MntBase**** Monto informado.(Largo Max 18)
+
+****MntMargenCom**** Monto informado .(Largo Max 18)
+
 ****TasaIVA:****  3 enteros, 2 decimales en Porcentaje (Ej: 19.5).(Largo Max 6)
 
 ****IVA:**** El IVA.(Largo Max 18)
+
+****IVAProp**** Las empresas que venden por cuenta de un mandatario, pueden opcional separar el IVA en propio.(Largo Max 18)
+
+****IVATerc**** Ídem al anterior.(Largo Max 18)
 
 ### Tag ImptoReten
 
@@ -324,9 +398,29 @@ Al generar este tipo de documento usted tiene 2 opciones
 
 ### Fin tag ImptoReten
 
+****IVANoRET**** Sólo en facturas de Compra en que hay retención de IVA por el emisor y Notas de Crédito o débito que reférencian facturas de compra. No se registra si es igual a 0.(Largo Max 18)
+
+****CredEC**** Artículo 21 del decreto ley N° 910/75. Este Es el único código que opera en forma opuesta al resto, ya que se resta al IVA general.(Largo Max 18)
+
+****GrntDep**** Sólo para empresas que usen envases en forma habitual, por su giro principal. Art.28,Inc3 Reglamento DL 825) (Cervezas, Jugos, Aguas Minerales, Bebidas Analcohólicas u otros autorizados por Resolución especial).(Largo Max 18)
+
+****ValComNeto**** Suma de detalle de Valores de Comisiones y Otros Cargos.(Largo Max 18)
+
+****ValComExe****  Suma de detalles de valores de comisiones y otros cargos no afectos o exentos.(Largo Max 18)
+
+****ValComIVA**** Suma de detalle de IVA de Valor de Comisiones y Otros Cargos.(Largo Max 18)
+
 ****MntTotal:**** Monto neto + Monto no afecto o exento + IVA + Impuestos Adicionales + Impuestos Específicos + IVA Margen
  Comercialización +IVA Anticipado + Garantía por depósito de envases o embalajes - Crédito empresas constructoras- IVA Retenido productos (en caso de facturas de compra) -  Valor Neto Comisiones y Otros Cargos  - IVA Comisiones y Otros Cargos - Valor Comisiones y Otros Cargos No Afectos o Exentos. (Los Impuestos Adicionales y el IVA Anticipado están detallados en la TABLA de Impuestos Adicionales y Retenciones).(Largo Max 18)
 
+****MntNF**** Suma de montos de bienes o servicios con Indicador de facturación/ exención = 2 menos Suma de montos de bienes o servicios con Indicador de facturación/ exención = 6.(Largo Max 18)
+
+****MontoPeriodo****  Monto Total + Monto no Facturable.(Largo Max 18)
+
+****SaldoAnterior**** Saldo Anterior. Se incluye sólo con fines de ilustrar con claridad el cobro.(Largo Max 18)
+
+****VlrPagar**** Valor cobrado.(Largo Max 18)
+ 
 ## Fin Tag Totales.
 
 ## Tag OtraMoneda
@@ -335,7 +429,17 @@ Al generar este tipo de documento usted tiene 2 opciones
 
 ****TpoCambio:****  1.Factor de conversión utilizado de pesos a Otra moneda 2. 6 enteros y 4 decimales 3. En documentos de Exportación corresponde al tipo de cambio de la fecha de emisión del documento, publicado por el Banco Central de Chile. 4. En documentos de Exportación es obligatorio informar para la conversión de otra moneda a pesos chilenos, y se informa en pesos chilenos.(Largo Max 10)
 
+****MntNetoOtrMnda**** Monto neto en otra moneda.(Largo Max 18)
+
 ****MntExeOtrMnda:****  Suma de valores total de ítems no afectos o exentos en Otra Moneda - descuentos globales en Otra Moneda + recargos globales en Otra Moneda (Asignados a ítems exentos o no afectos en Otra Moneda) En documentos de Exportación es obligatorio informar este campo en pesos chilenos.(Largo Max 18)
+
+****MntFaeCarneOtrMnda**** Suma de valores total de ítems no afectos o exentos en Otra Moneda - descuentos globales en Otra Moneda + recargos globales en Otra Moneda (Asignados a ítems exentos o no afectos en Otra Moneda) En documentos de Exportación es obligatorio informar este campo en pesos chilenos.(Largo Max 18)
+
+****MntMargComOtrMnda**** Monto informado en Otra Moneda.(Largo Max 18)
+
+****IVAOtrMnda**** IVA otra moneda.(Largo Max 18)
+
+****IVANoRetOtrMnda**** Sólo en facturas de Compra en que hay retención de IVA por el emisor y Notas de Crédito o débito que referencian facturas de compra. No se registra si es igual a 0.(Largo Max 18)
 
 ****MntTotOtrMnda:**** Monto neto en Otra Moneda + Monto no afecto o exento en Otra Moneda+ IVA en Otra Moneda+ Impuestos Adicionales en Otra Moneda + Impuestos Específicos En otra Moneda+ IVA Margen Comercialización en Otra Moneda + IVA Anticipado en Otra Moneda - IVA Retenido productos en Otra Moneda (en caso de facturas de compra) En documentos de Exportación es obligatorio informar este campo en pesos chilenos.(Largo Max 10)
 
@@ -353,7 +457,20 @@ Al generar este tipo de documento usted tiene 2 opciones
 
 ### Fin tag CdgItem
 
+****IndExe**** Indicador si es Exento o afecto.(Largo Max 1)
+
+****TpoDocLiq**** Para liquidaciones se debe registrar el código del docto. que se liquida.(Largo Max 3)
+
 ****NmbItem:**** Nombre del producto o servicio.(Largo Max 80)
+
+****DscItem**** Descripción Adicional del producto o servicio. Se utiliza para pack, servicios con detalle.(Largo Max 18)
+
+****QtyRef**** Cantidad para la unidad de medida de referencia (no se usa para el cálculo del valor neto) en 12 enteros y 6
+decimales.(Largo Max 18)
+
+****UnmdRef**** Glosa con unidad de medida de referencia.(Largo Max 4)
+
+****PrcRef**** Precio unitario para la unidad de medida de referencia (no se usa para el cálculo del valor neto) 12 enteros, 6 decimales.(Largo Max 18)
 
 ****QtyItem:****   Cantidad del ítem en 12 enteros y 6 decimales Obligatorio para facturas de venta, compra o notas que indican emisor opera como Agente Retenedor.(Largo Max 18)
 
@@ -361,13 +478,31 @@ Al generar este tipo de documento usted tiene 2 opciones
 
 ## Tag OtrMnda
 
-****PrcOtrMon:****  14 enteros 4 decimales. Obligatorio en Guías de despacho con Indicador de tipo de Traslado de bienes = 9.
+****PrcOtrMon:****  14 enteros 4 decimales. Obligatorio en Guías de despacho con Indicador de tipo de Traslado de bienes = 9.(Largo Max 18)
 
 ****Moneda:**** En Guía de Despacho se debe indicar si se informa un Precio Unitario en otra moneda, según tabla Banco Central.(Largo Max 3)
+
+****FctConv**** Factor para convertir a $ 6 enteros y 4 decimales.(Largo Max 10)
+
+****DctoOtrMnda**** Dinero correspondiente al Descuento en %. Totaliza todos los descuentos otorgados al ítem en otra moneda.(Largo Max 18)
+
+****RecargoOtrMnda**** Dinero correspondiente al Recargo en %. Totaliza todos los recargos otorgados al ítem en otra moneda.(Largo Max 18)
 
 ****MontoItemOtrMnda:**** (Precio Unitario en otra moneda * Cantidad ) – Descuento en otra moneda + Recargo en otra moneda.(Largo Max ).(Largo Max 10)
 
 ## Fin tag OtrMnda
+
+****UnmdItem**** Unidad de medida.(Largo Max 4)
+
+****PrcItem**** 12 enteros, 6 decimales.(Largo Max 18)
+
+****DescuentoPct**** Descuento (%) en 3 enteros y 2 decimales.(Largo Max 5)
+
+****DescuentoMonto**** Correspondiente al anterior. Totaliza todos los descuentos otorgados al ítem.(Largo Max 18)
+
+****RecargoPct**** Recargo (%) en 3 enteros y 2 decimales.(Largo Max 5)
+
+****RecargoMonto**** Correspondiente al anterior. Totaliza todos los recargos otorgados al ítem.(Largo Max 18)
 
 ****CodImpAdic:**** Indica el código según tabla de códigos (Ver en Índice 4.- Codificación Tipos de Impuesto). (Largo Max 6)
 
@@ -377,26 +512,71 @@ Al generar este tipo de documento usted tiene 2 opciones
 
 ## Tag DscRcgGlobal
 
+****IndExeDR**** Indica si el descuento o recargo afecta a ítems exentos o no afectos a IVA.(Largo Max 1)
+
 ****NroLinDR:**** Número de descuento o recargo. De 1 a 20.
 
 ****TpoMov:**** D(descuento) o R(recargo).
+
+****GlosaDR**** Especificación de descuento o recargo.(Largo Max 45)
 
 ****TpoValor:****  Indica si es porcentaje o monto.
 
 ****ValorDR:**** Valor del descuento o recargo en 16 enteros y 2 decimales.
 
+****ValorDROtrMnda**** Valor en otra moneda.(Largo Max 18)
+
 ## Fin Tag DscRcgGlobal
 
-## Tag Referencia
+## Tag Comisiones
+
+****TipoMovim**** C (comisión) u O (otros cargos).(Largo Max 1)
+
+****NroLinCom**** Número de comisión u otro cargo.(De 1 a 20)
+
+****Glosa**** Especificación de la comisión u otro cargo.(Largo Max 60)
+
+****ValComNeto**** Valor Neto de la comisión/otro cargo.(Largo Max 18)
+
+****ValComExe**** Valor Exento de la comisión/otro cargo.(Largo Max 18) 
+
+****ValComIVA**** Valor del IVA de la comisión/otros cargos.(Largo Max 18) 
+
+## Fin Tag Comisiones
+
+## Tag Referencia (Para Boletas Exentas o Afectas)
+
+****NroLinRef**** (Número de la referencia. De 1 a 40 )
+
+****CodRef**** Codigo de referencia.(Largo Max 1)
+
+****RazonRef**** Explicitar razón.(Largo Max 90)
+
+****CodVndor**** Codigo vendedor.(Largo Max 8)
+
+****CodCaja**** Codigo caja.(Largo Max 8)
+
+## Fin Tag Referencia
+
+## Tag Referencia (Para los Demás Documentos)
+****NroLinRef**** (Número de la referencia. De 1 a 40)
 
 ****TpoDocRef:**** Tipo de documento de referencia.(Largo Max 1)
 
+****IndGlobal**** Tipo Documento de referencia.(Largo Max 1)
+
 ****FolioRef:**** Folio de documento que referencia. Debe ser cero sólo si el documento tiene encendido el indicador de referencia global. Puede ser alfanumérico si se trata de un documento no tributario(rango 800).(Largo Max 18)
 
+****RUTOtr**** Sólo si el documento de referencia es de tipo tributario y fue emitido por otro contribuyente 
+(Con guión y dígito verificador).(Largo Max 10)
+
+****IdAdicOtr**** Código de identificación adicional para uso libre.(Largo Max 20)
+ 
 ****FchRef:**** fecha de referencia del documento.(Largo Max 10)
 
-****RazonRef:**** Explícitar razón de la referencia del documento.(Largo Max 90)
+****CodRef**** Código de referencia.(Largo Max 1) 
 
+****RazonRef:**** Explícitar razón de la referencia del documento.(Largo Max 90)
 ## Fin Tag Referencia
 
 ## Tag Adjunto
@@ -410,3 +590,4 @@ Al generar este tipo de documento usted tiene 2 opciones
 ****Impresora:**** uta-nombre impresora.
 
 ****Copias:**** cantidad de copias que se desean imprimir.
+## Fin Tag Adjunto
