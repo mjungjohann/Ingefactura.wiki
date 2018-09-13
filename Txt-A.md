@@ -110,7 +110,7 @@ El siguiente txt sera explicado campo por campo desde izquierda a derecha. Los c
 
 ****IVA:**** En este campo va el 19% del monto neto .(Largo Max 18)
 
-****Monto Total:**** Si el documento es exento, debe colocar en total 0.(Largo Max 18)
+****Monto Total:**** Si el documento es exento.(Largo Max 18)
 
 ****Timestamp:**** Hora y fecha de generación del documento.**** En caso de que no se incluya, el sistema lo asignara automáticamente.****
 
