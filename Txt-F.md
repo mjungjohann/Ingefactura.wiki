@@ -136,8 +136,10 @@ El 43 esta reservado para detalles,cada detalle debe estar separado por el cará
 
 ****16**** código Impuesto adicional.(Largo Max 3)
 
-##Linea Numero 47
+## Linea Numero 47
+
 Con el numero 47 podrá agrega un correo de receptor. Al igual que en detalle después del carácter ~se ingresa el correo receptor
 
 ## Linea Numero 48
+
 En la linea 48 se agregan observaciones. Al igual que detalle después del carácter ~ se ingresa la observación
