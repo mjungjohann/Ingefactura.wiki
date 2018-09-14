@@ -50,7 +50,7 @@ public class TestPost {
                 //documento convertido a string
                 String archivo = FileUtils.readFileToString(file);
                 //url del web service
-                HttpsURLConnection connection = (HttpsURLConnection) new URL(https://develop.ingefactura.cl/wsRest/web/com/dte).openConnection(); 
+                HttpsURLConnection connection = (HttpsURLConnection) new URL("https://develop.ingefactura.cl/wsRest/web/com/dte").openConnection(); 
                                    
                 //parametros de envio
                 connection.setDoOutput(true);
