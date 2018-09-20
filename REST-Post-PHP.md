@@ -1,6 +1,7 @@
 # Ejemplo POST Rest en php
 
 ````php
+<?php
      $url='https://api.ingefactura.cl/wsRest/web/com/dte';
      //token de acceso (Se debe pedir a soporte de ingefactura)
      $token='asd12eqwewef1easdad12e';
@@ -28,5 +29,5 @@
      $data = htmlentities($response);
      //se imprime 
      echo $data;
-
+?>
 ````
