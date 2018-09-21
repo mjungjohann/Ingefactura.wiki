@@ -1,5 +1,10 @@
 # Ejemplo POST Rest en php
 
+## Seguridad
+
+Para poder comunicarse con el web service es necesario el uso de un token, el cual estará en la cabecera de la petición.El token lo debe solicitar a nuestro equipo de Ingefactura (soporte@ingefactura.cl).
+
+
 ````php
 <?php 
      //tipo de archivo que se va a enviar
