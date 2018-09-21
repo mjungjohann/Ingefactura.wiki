@@ -12,5 +12,5 @@ Dentro de la modalidad online se encuentran la conectividad por medio de 2 tipos
 * [Ejemplo Java SOAP](https://github.com/mjungjohann/Ingefactura/wiki/SOAP-POST-java)
 * [Ejemplo Php SOAP](https://github.com/mjungjohann/Ingefactura/wiki/SOAP-Post-php)
 
-Para el uso de de la integración de los 2 tipos de web service se necesita usar alguno de los [tipos de archivo] disponibles(https://github.com/mjungjohann/Ingefactura/wiki/Formato-de-archivo).
+Para el uso de de la integración de los 2 tipos de web service se necesita usar alguno de los [tipos de archivo](https://github.com/mjungjohann/Ingefactura/wiki/Formato-de-archivo) disponibles.
 
