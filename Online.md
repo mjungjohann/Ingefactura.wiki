@@ -1,6 +1,6 @@
 # integración Online
 
-Dentro de la modalidad online se encuentran la conectividad por medio de 2 tipos de web Service: Web Service REST y Web Service SOAP.
+Dentro de la modalidad online se encuentran la conectividad por medio de 2 tipos de web service: Web Service REST y Web Service SOAP.
 
 Para el uso de la integración de los 2 tipos de web service se necesita usar alguno de los [tipos de archivo](https://github.com/mjungjohann/Ingefactura/wiki/Formato-de-archivo) disponibles.
 
