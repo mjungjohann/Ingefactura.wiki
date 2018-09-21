@@ -47,6 +47,7 @@ El siguiente txt sera explicado campo por campo desde izquierda a derecha. Los c
 
 ****Fecha de vencimiento:**** Fecha de vencimiento del documento.  Formato de la fecha:  YYYY-MM-DD(año-mes-dia).(Largo Max 10)
 
+
 ## Linea 2 (datos emisor)
 
 ****Rut emisor:**** En este campo va el Rut del emisor. Debe ir sin puntos y con guión.(Largo Max 10)
@@ -228,3 +229,150 @@ El siguiente txt sera explicado campo por campo desde izquierda a derecha. Los c
 
 # **Al terminar el documento txt A es necesario Terminarlo con el caracter /**
 
+
+
+
+````java
+ejmeplo boleta
+````
+
+## linea 1 (datos del documento)
+****Tipo de documento:****  En este campo debe ir el tipo de documento que se desea enviar.(Largo Max 3)
+
+****Folio del documento:**** En este campo debe ir el folio del documento.(Largo Max 10)
+
+****Emisión contable :**** Fecha de emisión del documento. Formato de la fecha:  YYYY-MM-DD(año-mes-dia).(Largo Max 10)
+
+****Indicador Servicio:**** El objetivo del indicador es identificar el tipo de transacción.(Largo Max 1)
+
+****Indicador de Montos Netos:**** Este indicador se utiliza para expresar que el precio unitario y el valor de todas las líneas de detalles corresponden a Montos netos, es decir no incluyen el IVA. Sólo se aplica para empresas que tienen autorización para emitir las boletas desglosando el IVA.
+No aplica en boleta exenta.
+
+****Periodo Desde:**** Se usa para servicios periódicos
+(Fecha inicial del servicio facturado).(Largo Max 10)
+
+****Periodo Hasta:**** Se usa para servicios periódicos.(Largo Max 10)
+
+****Fecha de vencimiento:**** Fecha de vencimiento del documento.  Formato de la fecha:  YYYY-MM-DD(año-mes-dia).(Largo Max 10)
+
+
+## Linea 2 (datos emisor)
+
+****Rut emisor:**** En este campo va el Rut del emisor. Debe ir sin puntos y con guión.(Largo Max 10)
+
+****Razón Social:**** Nombre por el cual se le conoce publicamente a la empresa.(Largo Max 100)
+
+****Giro del negocio**** Clasificación en a cual se clasifica su empresa de acuerdo a la actividad.(Largo Max 80)
+
+****Código Sucursal**** Código de la sucursal inscrita en el SII. Si no hay sucursales se puede omitir.(Largo Max 9)
+
+****Dirección Origen de la sucursal:**** Datos opcional, Dirección de sucursal desde donde se despachan bienes o de sucursal que emite el documento si no hay despacho de documentos.(Largo Max 70)
+
+****Código sucursal:**** En este campo va el código de la sucursal inscrita en el SII.(Largo Max 9)
+
+****Dirección origen de la sucursal:**** Dirección donde se esta emitiendo el documento.(Largo Max 60)
+
+****Comuna Origen**** Análogo de dirección origen de la comuna.(Largo Max 20)
+
+****Ciudad Origen**** Análogo de dirección origen de la comuna.(Largo Max 20)
+
+
+## Linea 3 (Datos del receptor)
+
+****Rut Receptor:**** En este campo va el Rut del receptor, Recuerde que debe ir sin puntos y con guión.(Largo Max 10)
+
+****Código interno del Receptor:**** En este campo va el código interno del cliente.(Largo Max 20)
+
+****Razón social:**** Razón social del receptor.(Largo Max 100)
+
+****Contacto:**** Glosa con nombre y telefono de contacto.(Largo Max 80)
+
+****Dirección Comercial Receptor:**** Dirección comercial.(Largo Max 70)
+
+****Comuna Comercial Receptor:**** Comuna Receptor.(Largo Max 20)
+
+****Ciudad Comercial Receptor:**** Ciudad Receptor.(Largo Max 20)
+
+##  Linea 4 (Datos Totales)
+
+****Monto Exento:**** En este campo va: Sumatoria de ítems no afectos o exentos - descuentos globales + recargos globales (asignado a ítems no afectados).(Largo Max 18)
+
+****Monto Total:****  (Largo Max 18)
+
+****Monto no Facturable:**** Corresponde a la suma de montos de bienes o servicios con Indicador exención = 2.(Largo Max 18)
+
+****Monto Período:**** Monto Total + Monto no Facutrable.(Largo Max 18)
+
+****Saldo Anterior:**** Se incluye solo con fines de ilustrar con claridad el cobro.(Largo Max 18)
+
+****Valor a pagar**** Valor cobrado. Boletas= Valor total + Saldo anterior.(Largo Max 18)
+
+# Separador de seccion ~ en la sexta linea.
+
+
+## linea 6
+
+****Comienzo tabla Codigo Item:**** Soporta una ocurrencia del par codigo - valor.
+
+****Tipo de codigo:**** Tipo de codificación utilizada standard, hasta 5 tipos de codigo.(Largo Max 10)
+
+****Codigo:**** Codigo del producto de acuerdo al tipo de codificación indicada en campo anterior(Largo Max 35)
+
+****Indicador de Exencion:**** Indica si el servicio es exento o no afecto a impuesto o de monto no debe ser facturado.(Largo Max 1)
+
+****Nombre del Item:**** Nombre del producto o servicio.(Largo Max 80)
+
+****Descripción adicional del ítem:**** Descripción adicional del producto o servicio. Se utiliza para pack, servicios con detalle .(Largo Max 1000)
+
+****Cantidad del Item:**** Se debe indicar en el caso de ventas de mercaderias o productos.(Largo Max 12 incluye 6 fracción)
+
+****Unidad de Medida:**** Glosa con unidad de medida.(Largo Max 4)
+
+****Precio Unitario del Item en Pesos:**** Este precio es bruto con iva, excepto cuando el indicador montos netos = 2 ,  se debe indicar en el caso de ventas de mercaderias o productos.(Largo Max 12 incluye 6 fracción)
+
+****Porcentaje de Descuento:**** Porcentaje (%) de Descuento, de 3 enteros y 2 decimales.
+
+****Monto de Descuento:**** Correspondiente al anterior. Totaliza el descuento aplicado al item. Este monto es bruto con IVA, excepto cuando el Indicador Montos Netos tiene el valor 2.(Largo Max 18)
+
+****Monto por Linea de Detalle:**** (Precio Unitario * Cantidad) - Monto Descuento + Monto Recargo
+Este valor es bruto (con IVA), excepto cuando el campo Indicador Montos Netos tiene el valor 2.(Largo Max 18)
+
+
+### ******Dependiendo de la cantidad de productos el separador de sección ~ , se ubicara debajo del ultimo producto. Los siguientes separadores tambien cumplen con esta regla.******
+
+
+## Linea 21 (Datos adjuntos) 
+
+****Dato Adjunto 1:**** Dato Adjunto 1 (Dato se imprime en Zona del Recpetor del documento).
+
+****Dato Adjunto 2:**** Dato Adjunto 2 (Dato se imprime en Zona del Recpetor del documento).
+
+****Dato Adjunto 3:**** Dato Adjunto 3 (Dato se imprime en Zona del Recpetor del documento).
+
+****Observación:**** Este dato se visualizara en la factura en la parte inferior izquierdo donde dice Observación.
+
+****mail receptor**** Esta información es utilizada para el envío de correo por mandato del cliente. En este caso, los tres campos son obligatorios
+ 
+****mail receptor**** Esta información es utilizada para el envío de correo por mandato del cliente. En este caso, los tres campos son obligatorios
+
+****mail receptor**** Esta información es utilizada para el envío de correo por mandato del cliente. En este caso, los tres campos son obligatorios
+
+****Nombre Impresora:**** Se debe indicar el nombre que posee la impresora en Windows (Esta impresora debe estar en RED y visible desde el Servidor en el que se ejecuta WinDTEService.
+
+****Número de Copias:**** Cantidad de copias que se requiere imprimir.(Largo Max 1)
+
+
+
+## (Descuentos y/o Recargos)
+
+****Numero de línea o secuencial :**** Opcional, si se incluye esta línea debe haber al menos 1 dato y debe ir el dato de numero de línea(Largo Max 3)
+
+****Tipo de movimiento:**** Indica Descuento o Recargo Global.(Largo Max 1)
+
+****Glosa:**** Especificación del descuento o recargo.(Largo Max 45)
+
+****Tipo de valor:**** El tipo de valor debe ser en % o en $.(Largo Max 1)
+
+****Valor:**** Valor del descuento en 16 enteros y 2 decimales.(Largo Max 16 incluye 2 fracción)
+
+****Indicador exención:**** Opcional si afecta a Items exentos o no afectos a IVA. Ej; Cobro de ventas o servicios de otras empresas que ya pagaron el IVA.(Largo Max 1)
