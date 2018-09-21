@@ -69,6 +69,8 @@ public class TestPost {
                  
                 //respuesta del web service , este archivo es un xml el cual se debe des-marshalizar
                 InputStream salida = connection.getInputStream();
+                String xmlRespuesta = IOUtils.toString(salida,"UTF-8");
+                System.out.println(xmlRespuesta);
        
        } catch (FileNotFoundException ex) {
             ex.printStackTrace();
