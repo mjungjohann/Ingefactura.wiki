@@ -453,38 +453,41 @@ b) Si el Indicador Montos Netos  = 2 se calcula como Monto Neto + Iva + Monto Ex
 
 ****Valor a pagar**** "Valor cobrado. Boletas= Valor total + Saldo anterior".(Largo Max 18)
 
-# Separador de seccion ~ en la sexta linea.
+# Separador de sección ~ .
+
+
 
 # (Detalle de producto o servicio)
 
 ****Comienzo tabla Codigo Item**** Soporta una ocurrencia del par codigo - valor.(Largo Max 18)
 
-****Tipo de codigo**** Tipo de codificación utilizada standard, hasta 5 tipos de codigo.(Largo Max 18)
+****Tipo de codigo**** Tipo de codificación utilizada standard, hasta 5 tipos de codigo.(Largo Max 10)
 
-****Codigor**** Codigo del producto de acuerdo al tipo de codificación indicada en campo anterior.(Largo Max 18)
+****Codigor**** Codigo del producto de acuerdo al tipo de codificación indicada en campo anterior.(Largo Max 35)
 
-****Indicador de Exencion**** Indica si el servicio es exento o no afecto a impuesto o de monto no debe ser facturado..(Largo Max 18)
+****Indicador de Exencion**** Indica si el servicio es exento o no afecto a impuesto o de monto no debe ser facturado..(Largo Max 1)
 
-****Nombre del Item**** Nombre del producto o servicio.(Largo Max 18)
+****Nombre del Item**** Nombre del producto o servicio.(Largo Max 80)
 
-****Descripción adicional del ítem**** "Descripción adicional del producto o servicio.
-Se utiliza para pack, servicios con detalle ".(Largo Max 18)
+****Descripción adicional del ítem**** "Descripción adicional del producto o servicio. Se utiliza para pack, servicios con detalle ".(Largo Max 1000)
 
-****Cantidad del Item**** Cantidad del Item.(Largo Max 18)
+****Cantidad del Item**** Cantidad del Item.(Largo Max "12 incluye 6 fracción")
 
-****Unidad de Medida**** Glosa con unidad de medida.(Largo Max 18)
+****Unidad de Medida**** Glosa con unidad de medida.(Largo Max 4)
 
-****Precio Unitario del Item en Pesos**** Este precio es bruto con iva, excepto cuando el indicador montos netos = 2 ,  se debe indicar en el caso de ventas de mercaderias o productos.(Largo Max 18)
+****Precio Unitario del Item en Pesos**** Este precio es bruto con iva, excepto cuando el indicador montos netos = 2 ,  se debe indicar en el caso de ventas de mercaderias o productos.(Largo Max  "12 incluye 6 fracción")
 
-****Porcentaje de Descuento**** Porcentaje (%) de Descuento, de 3 enteros y 2 decimales.(Largo Max 18)
+****Porcentaje de Descuento**** Porcentaje (%) de Descuento, de 3 enteros y 2 decimales.
 
-****Monto de Descuento**** Correspondiente al anterior. Totaliza el descuento aplicado al item. Este monto es bruto con IVA, excepto cuando el Indicador Montos Netos tiene el valor 2.(Largo Max 18)
+****Monto de Descuento**** Correspondiente al anterior. Totaliza el descuento aplicado al item. Este monto es bruto con IVA, excepto cuando el Indicador Montos Netos tiene el valor 2.
 
 ****Monto por Linea de Detalle. **** "(Precio Unitario * Cantidad) - Monto Descuento + Monto Recargo
 Este valor es bruto (con IVA), excepto cuando el campo Indicador Montos Netos tiene el valor 2."(Largo Max 18)
 
+# Separador de sección ~ .
 
 
+## (Datos adjuntos) 
 
 
 
