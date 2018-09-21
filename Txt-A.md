@@ -489,5 +489,37 @@ Este valor es bruto (con IVA), excepto cuando el campo Indicador Montos Netos ti
 
 ## (Datos adjuntos) 
 
+****Dato Adjunto 1**** Dato Adjunto 1 (Dato se imprime en Zona del Recpetor del documento).
 
+****Dato Adjunto 2**** Dato Adjunto 2 (Dato se imprime en Zona del Recpetor del documento).
+
+****Dato Adjunto 3**** Dato Adjunto 3 (Dato se imprime en Zona del Recpetor del documento).
+
+****Observación**** Este dato se visualizara en la factura en la parte inferior izquierdo donde dice Observación.
+
+****mail receptor**** Esta información es utilizada para el envío de correo por mandato del cliente. En este caso, los tres campos son obligatorios.
+
+****mail emisor**** Esta información es utilizada para el envío de correo por mandato del cliente. En este caso, los tres campos son obligatorios.
+
+****subject**** Esta información es utilizada para el envío de correo por mandato del cliente. En este caso, los tres campos son obligatorios.
+
+****Nombre Impresora**** Se debe indicar el nombre que posee la impresora en Windows (Esta impresora debe estar en RED y visible desde el Servidor en el que se ejecuta WinDTEService.
+
+****Número de Copias**** Cantidad de copias que se requiere imprimir .(Largo Max 1)
+
+# Separador de sección ~ .
+
+## (Descuentos y recargos globales) 
+
+****Numero de línea o secuencial **** Opcional, si se incluye esta línea debe haber al menos 1 dato y debe ir el dato de numero de línea.(Largo Max 3)
+
+****Tipo de movimiento**** Indica Descuento o Recargo Global.(Largo Max 1)
+
+****Glosa**** Especificación del descuento o recargo.(Largo Max 45)
+
+****Tipo de valor**** El tipo de valor debe ser en % o en $.(Largo Max 1)
+
+****Valor**** Valor del descuento en 16 enteros y 2 decimales.(Largo Max 16 incluye 2 fracción)
+
+****Indicador exención**** Opcional si afecta a Items exentos o no afectos a IVA. Ej; Cobro de ventas o servicios de otras empresas que ya pagaron el IVA.(Largo Max 1)
 
