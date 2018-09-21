@@ -28,6 +28,9 @@ D|DESCUENTO|$|15360|0|}
 
 El siguiente txt sera explicado campo por campo desde izquierda a derecha. Los campos están separados por el caracter | , antes y después de este caracter debe haber un dato.
 
+# Ejemplo factura electronica
+
+
 ## Campos
 
 ## linea 1 (datos del documento)
@@ -89,7 +92,7 @@ El siguiente txt sera explicado campo por campo desde izquierda a derecha. Los c
 
 ****Ciudad Comercial Receptor:**** Ciudad Receptor.(Largo Max 20)
 
-## Linea 4 (Datos de transporte)(No valido para Boleta)
+## Linea 4 (Datos de transporte)
 
 ****Patente:**** Patente del vehículo donde se transportara los productos.(Largo Max 8)
 
@@ -230,7 +233,7 @@ El siguiente txt sera explicado campo por campo desde izquierda a derecha. Los c
 # **Al terminar el documento txt A es necesario Terminarlo con el caracter /**
 
 
-# Ejmplo Txt a (Boleta)
+# Ejemplo Txt a (Boleta)
 
 ````java
 
