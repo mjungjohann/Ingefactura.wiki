@@ -4,7 +4,12 @@
 
 Para poder comunicarse con el web service es necesario el uso de un token, el cual estará en la cabecera de la petición.El token lo debe solicitar a nuestro equipo de Ingefactura (soporte@ingefactura.cl).
 
-El archivo xml debe ****enviarlo sin el header**** (xml version="1.0" encoding="ISO-8859-1")
+## Enviar request
+
+Los web service utilizan la comunicación por xml.
+
+Las peticiones son HTTPS SAOP. El web service al ser de tipo SOAP posee una ruta WSDL ejemplo:
+
 
 ````php
 $url= "https://develop.ingefactura.cl/wsDte/igf?wsdl"; 
@@ -63,3 +68,5 @@ $url= "https://develop.ingefactura.cl/wsDte/igf?wsdl";
                 echo $e->getMessage();
             }
 ````
+
+Nota El archivo xml debe ****enviarlo sin el header**** (xml version="1.0" encoding="ISO-8859-1") por que el código php produce errores con los archivos xml.
