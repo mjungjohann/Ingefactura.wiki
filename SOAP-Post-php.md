@@ -69,4 +69,4 @@ $url= "https://develop.ingefactura.cl/wsDte/igf?wsdl";
             }
 ````
 
-Nota El archivo xml debe ****enviarlo sin el header**** (xml version="1.0" encoding="ISO-8859-1") por que el código php genera errores con los archivos xml.
+****Nota:**** El archivo xml debe ****enviarlo sin el header**** (xml version="1.0" encoding="ISO-8859-1") por que el código php genera errores con los archivos xml.
