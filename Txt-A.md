@@ -376,3 +376,25 @@ Este valor es bruto (con IVA), excepto cuando el campo Indicador Montos Netos ti
 ****Valor:**** Valor del descuento en 16 enteros y 2 decimales.(Largo Max 16 incluye 2 fracción)
 
 ****Indicador exención:**** Opcional si afecta a Items exentos o no afectos a IVA. Ej; Cobro de ventas o servicios de otras empresas que ya pagaron el IVA.(Largo Max 1)
+
+
+````java
+ejemplo
+````
+
+****Tipo de documento:**** 39: Boleta Electrónica 41: Boleta No Afecta o Exenta Electrónica(Largo Max 2)
+
+****Folio del Documento:**** Folio autorizado por SII.(Largo Max 10)
+
+****Emisión Contable:**** Fecha de Emisión.(Largo Max 10)
+
+****Indicador Servicio:**** El objetivo del indicador es identificar el tipo de transacción.(Largo Max 1)
+
+****Indicador de Montos Netos:**** Este indicador se utiliza para expresar que el precio unitario y el valor de todas las líneas de detalles corresponden a Montos netos, es decir no incluyen el IVA. Sólo se aplica para empresas que tienen autorización para emitir las boletas desglosando el IVA.
+No aplica en boleta exenta.(Largo Max 1)
+
+****Periodo Desde**** Se usa para servicios periódicos (Fecha inicial del servicio facturado).(Largo Max 10)
+
+****Periodo Hasta:**** Se usa para servicios periódicos (Fecha final del servicio facturado).(Largo Max 10)
+
+****Fecha de Vencimiento**** Fecha Vencimiento del Documento, uso para pago.(Largo Max 10)
