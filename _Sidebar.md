@@ -1,5 +1,5 @@
 * [Inicio](https://github.com/mjungjohann/Ingefactura/wiki/Home)
-* [Formas de Integración](https://github.com/mjungjohann/Ingefactura/wiki/Formas-Integraci%C3%B3n)
+* [Formas de Integración](https://github.com/mjungjohann/Ingefactura/wiki/Formas-de-Integraci%C3%B3n)
 * [OffLine](https://github.com/mjungjohann/Ingefactura/wiki/OffLine)
   * [Con Archivos](https://github.com/mjungjohann/Ingefactura/wiki/Con-Archivos)
   * [Con Base de Datos](https://github.com/mjungjohann/Ingefactura/wiki/BaseDatos)
