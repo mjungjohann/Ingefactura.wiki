@@ -230,7 +230,7 @@ El siguiente txt sera explicado campo por campo desde izquierda a derecha. Los c
 # **Al terminar el documento txt A es necesario Terminarlo con el caracter /**
 
 
-
+# Ejmplo Txt a (Boleta)
 
 ````java
 
