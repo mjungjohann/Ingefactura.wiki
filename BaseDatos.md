@@ -5,4 +5,4 @@ Para este tipo de integración se utiliza una bd que este en su computador(Insta
 Si desea utilizar este tipo de integración se puede comunicar con nuestro equipo de soporte (soporte@ingefactura.cl).
 
 
-****# preguntar bien esto....****
+# ****preguntar bien esto....****
