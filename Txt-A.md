@@ -382,6 +382,8 @@ Este valor es bruto (con IVA), excepto cuando el campo Indicador Montos Netos ti
 ejemplo
 ````
 
+## (datos del documento)
+
 ****Tipo de documento:**** 39: Boleta Electrónica 41: Boleta No Afecta o Exenta Electrónica(Largo Max 2)
 
 ****Folio del Documento:**** Folio autorizado por SII.(Largo Max 10)
@@ -398,3 +400,41 @@ No aplica en boleta exenta.(Largo Max 1)
 ****Periodo Hasta:**** Se usa para servicios periódicos (Fecha final del servicio facturado).(Largo Max 10)
 
 ****Fecha de Vencimiento**** Fecha Vencimiento del Documento, uso para pago.(Largo Max 10)
+
+
+## (datos emisor)
+
+
+****Rut Emisor**** Con guion y digito verificador.(Largo Max 10)
+
+****Razón Social**** Razon social del emisor.(Largo Max 100)
+
+****Giro del Negocio**** Debe indicar el giro del emisor. No es preciso registrar todos los giros, solo el que corresponde a la transacción..(Largo Max 80)
+
+****Código Sucursal**** Código de la sucursal inscrita en el SII. Si no hay sucursales se puede omitir.(Largo Max 9)
+
+****Dirección Origen de la sucursal**** Datos opcional, Direción de sucursal desde donde se despachan bienes o de sucursal que emite el documento si no hay despacho de documentos.(Largo Max 70)
+
+****Comuna Origen**** Dato opcional.(Largo Max 20)
+
+****Ciudad Origen**** Dato opcional.(Largo Max 20)
+
+## (Datos del receptor)
+
+****Rut Receptor**** Rut del receptor.(Largo Max 10)
+
+****Código interno del receptor**** Para identificación adicional interna del Receptor.(Largo Max 20)
+
+****Razon Social**** Obligatorio En Boletas si Indicador Servicio=3 Y RUT =0.(Largo Max 20)
+
+****Contacto**** Glosa con nombre y telefono de contacto .(Largo Max 20)
+
+****Direccion Comercial Receptor**** Dirección Comercial.(Largo Max 20)
+
+****Comuna Comercial Receptor**** Comuna Receptor.(Largo Max 20)
+
+****Ciudad Comercial Receptor**** Ciudad Receptor.(Largo Max 20)
+
+
+## (Datos Totales)
+
