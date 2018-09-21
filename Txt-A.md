@@ -419,17 +419,18 @@ No aplica en boleta exenta.(Largo Max 1)
 
 ****Ciudad Origen**** Dato opcional.(Largo Max 20)
 
+
 ## (Datos del receptor)
 
 ****Rut Receptor**** Rut del receptor.(Largo Max 10)
 
 ****Código interno del receptor**** Para identificación adicional interna del Receptor.(Largo Max 20)
 
-****Razon Social**** Obligatorio En Boletas si Indicador Servicio=3 Y RUT =0.(Largo Max 20)
+****Razon Social**** Obligatorio En Boletas si Indicador Servicio=3 Y RUT =0.(Largo Max 40)
 
-****Contacto**** Glosa con nombre y telefono de contacto .(Largo Max 20)
+****Contacto**** Glosa con nombre y telefono de contacto .(Largo Max 80)
 
-****Direccion Comercial Receptor**** Dirección Comercial.(Largo Max 20)
+****Direccion Comercial Receptor**** Dirección Comercial.(Largo Max 70)
 
 ****Comuna Comercial Receptor**** Comuna Receptor.(Largo Max 20)
 
@@ -437,4 +438,53 @@ No aplica en boleta exenta.(Largo Max 1)
 
 
 ## (Datos Totales)
+
+****Monto Exento**** Sumatoria de ítemes no afectos o exentos - descuentos globales + recargos globales (asignados a ítemes no afectos).(Largo Max 18)
+
+****Monto Total**** " a) Si no esta presente el indicador Montos Netos se calcula como:
+Suma de valor por línea de detalle - Descuentos + Recargos (De los items que no tienen Indicador de exención = 2)
+b) Si el Indicador Montos Netos  = 2 se calcula como Monto Neto + Iva + Monto Exento.".(Largo Max 18)
+
+****Monto no Facturable**** Corresponde a la suma de montos de bienes o servicios con Indicador exención = 2.(Largo Max 18)
+
+****Monto Período**** Monto Total + Monto no Facutrable.(Largo Max 18)
+
+****Saldo Anterior**** Se incluye solo con fines de ilustrar con claridad el cobro.(Largo Max 18)
+
+****Valor a pagar**** "Valor cobrado. Boletas= Valor total + Saldo anterior".(Largo Max 18)
+
+# Separador de seccion ~ en la sexta linea.
+
+# (Detalle de producto o servicio)
+
+****Comienzo tabla Codigo Item**** Soporta una ocurrencia del par codigo - valor.(Largo Max 18)
+
+****Tipo de codigo**** Tipo de codificación utilizada standard, hasta 5 tipos de codigo.(Largo Max 18)
+
+****Codigor**** Codigo del producto de acuerdo al tipo de codificación indicada en campo anterior.(Largo Max 18)
+
+****Indicador de Exencion**** Indica si el servicio es exento o no afecto a impuesto o de monto no debe ser facturado..(Largo Max 18)
+
+****Nombre del Item**** Nombre del producto o servicio.(Largo Max 18)
+
+****Descripción adicional del ítem**** "Descripción adicional del producto o servicio.
+Se utiliza para pack, servicios con detalle ".(Largo Max 18)
+
+****Cantidad del Item**** Cantidad del Item.(Largo Max 18)
+
+****Unidad de Medida**** Glosa con unidad de medida.(Largo Max 18)
+
+****Precio Unitario del Item en Pesos**** Este precio es bruto con iva, excepto cuando el indicador montos netos = 2 ,  se debe indicar en el caso de ventas de mercaderias o productos.(Largo Max 18)
+
+****Porcentaje de Descuento**** Porcentaje (%) de Descuento, de 3 enteros y 2 decimales.(Largo Max 18)
+
+****Monto de Descuento**** Correspondiente al anterior. Totaliza el descuento aplicado al item. Este monto es bruto con IVA, excepto cuando el Indicador Montos Netos tiene el valor 2.(Largo Max 18)
+
+****Monto por Linea de Detalle. **** "(Precio Unitario * Cantidad) - Monto Descuento + Monto Recargo
+Este valor es bruto (con IVA), excepto cuando el campo Indicador Montos Netos tiene el valor 2."(Largo Max 18)
+
+
+
+
+
 
