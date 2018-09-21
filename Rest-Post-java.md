@@ -67,7 +67,7 @@ public class TestPost {
                 os.writeBytes(archivo);
                 os.close();
                  
-                //respuesta del web service , este archivo es un xml el cual se debe des-marshalizar
+                //respuesta xml del web service 
                 InputStream salida = connection.getInputStream();
                 String xmlRespuesta = IOUtils.toString(salida,"UTF-8");
                 System.out.println(xmlRespuesta);
