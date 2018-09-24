@@ -44,4 +44,4 @@ Las peticiones son HTTPS Rest. El web service al ser de tipo Rest debe indicar e
      ?>
 ````
 
-****Nota:**** Los archivos xml se deben ****enviar sin el header**** (xml version="1.0" encoding="ISO-8859-1") ya que el código php generara errores
+****Nota:**** Los archivos xml se deben ****enviar sin el header**** (xml version="1.0" encoding="ISO-8859-1") ya que el código php generara errores.
