@@ -235,8 +235,6 @@ Numero de Copias: Cantidad de copias que se imprimirán.
 # Ejemplo Txt a (Boleta)
 
 ````java
-
-
 39|1|2015-11-12|3||||2015-12-12}
 76494269-8|INGEFACTURA LTDA|SERVICIOS INFORMATICOS||PEDRO BANNEN 0125|PROVIDENCIA|SANTIAGO}
 66666666-6||CLIENTE INDEFINIDO||PROVIDENCIA 123|SANTIAGO|SANTIAGO}
@@ -246,10 +244,11 @@ EAN|123456||NOMBRE DEL ITEM||90|UNI|2000|||180000}
 ~
 DatoAdjunto1|DatoAdjunto2|DatoAdjunto3|Observaciones|mailreceptor@receptor.cl|mailemisor@emisor.cl|Asunto del mail|BIXOLON SRP-350plusII|1}
 ~
+||||||||}
+~
 |||||}
 ~
 \
-
 ````
 
 ## linea 1 (datos del documento)
