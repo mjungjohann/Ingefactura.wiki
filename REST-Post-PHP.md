@@ -3,7 +3,6 @@
 ## Seguridad
 
 Para poder comunicarse con el web service es necesario el uso de un token, el cual estará en la cabecera de la petición.El token lo debe solicitar a nuestro equipo de Ingefactura (soporte@ingefactura.cl).
-
 ## Enviar una request  
 Las peticiones son HTTPS Rest. El web service al ser de tipo Rest debe indicar el método que se utilizará. En nuestro caso se utilizara un metodo POST, para enviar un archivo y recibir la respuesta del web service.
 
@@ -45,4 +44,4 @@ Las peticiones son HTTPS Rest. El web service al ser de tipo Rest debe indicar e
      ?>
 ````
 
-****Nota:**** Los archivos xml se deben ****enviar sin el header**** (xml version="1.0" encoding="ISO-8859-1") porque el código php genera errores con los archivos xml.
+****Nota:**** Los archivos xml se deben ****enviar sin el header**** (xml version="1.0" encoding="ISO-8859-1") ya que el código php generara errores
