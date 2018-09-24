@@ -100,36 +100,36 @@ Tasa IVA: Fila:4 ,Columna:37 ,Largo:5.
 
 IVA:  Fila:4 ,Columna:42 ,Largo:18.
 
-****Monto Total:**** Fila:4 ,Columna:60 ,Largo:18.
+Monto Total: Fila:4 ,Columna:60 ,Largo:18.
 
 ## Linea 5 (Detalle)
 
-****Tipo Código:**** Fila:5 ,Columna:1 ,Largo:10.
+Tipo Código: Fila:5 ,Columna:1 ,Largo:10.
 
-****Valor Código:**** Fila:5 ,Columna: 11,Largo:45.
+Valor Código: Fila:5 ,Columna: 11,Largo:45.
 
-****Indicador de facturación/exención:**** Fila:5 ,Columna:46 ,Largo:1.
+Indicador de facturación/exención: Fila:5 ,Columna:46 ,Largo:1.
 
-****Nombre Item:****  Fila:5 ,Columna: 47,Largo:80.
+Nombre Item:  Fila:5 ,Columna: 47,Largo:80.
 
-****Cantidad del item:**** Fila: 5,Columna: 127,Largo:18.
+Cantidad del item: Fila: 5,Columna: 127,Largo:18.
 
-****Fecha de Vencimiento:**** Fila:5 ,Columna:145 ,Largo:10.
+Fecha de Vencimiento: Fila:5 ,Columna:145 ,Largo:10.
 
-****Unidad de Medida Item:**** Fila:5 ,Columna: 155,Largo:4.
+Unidad de Medida Item: Fila:5 ,Columna: 155,Largo:4.
 
-****Precio Item:**** Fila:5 ,Columna:159 ,Largo:18.
+Precio Item: Fila:5 ,Columna:159 ,Largo:18.
 
-****Descuento Porcentaje:**** Fila:5 ,Columna:177 ,Largo:5.
+Descuento Porcentaje: Fila:5 ,Columna:177 ,Largo:5.
 
-****Descuento Monto:**** Fila:5, Columna:182, Largo 18.
+Descuento Monto: Fila:5, Columna:182, Largo 18.
 
-****Monto Item:**** Fila:5 ,Columna:200 ,Largo:18.
+Monto Item: Fila:5 ,Columna:200 ,Largo:18.
 
 ## Descuento/Recarga Global
 ## Fila 30
 
-****Tipo de Movimiento:**** Fila:30 ,Columna:1 ,Largo:1.
+****Tipo de Movimiento: Fila:30 ,Columna:1 ,Largo:1.
 
 ****Glosa Descripción:**** Fila:30 ,Columna:2 ,Largo:45.
 
