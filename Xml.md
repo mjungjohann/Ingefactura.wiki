@@ -466,126 +466,126 @@ DscItem: Descripción Adicional del producto o servicio. Se utiliza para pack, s
 QtyRef: Cantidad para la unidad de medida de referencia (no se usa para el cálculo del valor neto) en 12 enteros y 6
 decimales.(Largo Max 18)
 
-****UnmdRef**** Glosa con unidad de medida de referencia.(Largo Max 4)
+UnmdRef: Glosa con unidad de medida de referencia.(Largo Max 4)
 
-****PrcRef**** Precio unitario para la unidad de medida de referencia (no se usa para el cálculo del valor neto) 12 enteros, 6 decimales.(Largo Max 18)
+PrcRef: Precio unitario para la unidad de medida de referencia (no se usa para el cálculo del valor neto) 12 enteros, 6 decimales.(Largo Max 18)
 
-****QtyItem:****   Cantidad del ítem en 12 enteros y 6 decimales Obligatorio para facturas de venta, compra o notas que indican emisor opera como Agente Retenedor.(Largo Max 18)
+QtyItem: Cantidad del ítem en 12 enteros y 6 decimales Obligatorio para facturas de venta, compra o notas que indican emisor opera como Agente Retenedor.(Largo Max 18)
 
-****PrcItem:****  12 enteros, 6 decimales .(Largo Max 10)
+PrcItem:  12 enteros, 6 decimales .(Largo Max 10)
 
 ## Tag OtrMnda
 
-****PrcOtrMon:****  14 enteros 4 decimales. Obligatorio en Guías de despacho con Indicador de tipo de Traslado de bienes = 9.(Largo Max 18)
+PrcOtrMon:  14 enteros 4 decimales. Obligatorio en Guías de despacho con Indicador de tipo de Traslado de bienes = 9.(Largo Max 18)
 
-****Moneda:**** En Guía de Despacho se debe indicar si se informa un Precio Unitario en otra moneda, según tabla Banco Central.(Largo Max 3)
+Moneda: En Guía de Despacho se debe indicar si se informa un Precio Unitario en otra moneda, según tabla Banco Central.(Largo Max 3)
 
-****FctConv**** Factor para convertir a $ 6 enteros y 4 decimales.(Largo Max 10)
+FctConv: Factor para convertir a $ 6 enteros y 4 decimales.(Largo Max 10)
 
-****DctoOtrMnda**** Dinero correspondiente al Descuento en %. Totaliza todos los descuentos otorgados al ítem en otra moneda.(Largo Max 18)
+DctoOtrMnda: Dinero correspondiente al Descuento en %. Totaliza todos los descuentos otorgados al ítem en otra moneda.(Largo Max 18)
 
-****RecargoOtrMnda**** Dinero correspondiente al Recargo en %. Totaliza todos los recargos otorgados al ítem en otra moneda.(Largo Max 18)
+RecargoOtrMnda: Dinero correspondiente al Recargo en %. Totaliza todos los recargos otorgados al ítem en otra moneda.(Largo Max 18)
 
-****MontoItemOtrMnda:**** (Precio Unitario en otra moneda * Cantidad ) – Descuento en otra moneda + Recargo en otra moneda.(Largo Max ).(Largo Max 10)
+MontoItemOtrMnda: (Precio Unitario en otra moneda * Cantidad ) – Descuento en otra moneda + Recargo en otra moneda.(Largo Max ).(Largo Max 10)
 
 ## Fin tag OtrMnda
 
-****UnmdItem**** Unidad de medida.(Largo Max 4)
+UnmdItem: Unidad de medida.(Largo Max 4)
 
-****PrcItem**** 12 enteros, 6 decimales.(Largo Max 18)
+PrcItem: 12 enteros, 6 decimales.(Largo Max 18)
 
-****DescuentoPct**** Descuento (%) en 3 enteros y 2 decimales.(Largo Max 5)
+DescuentoPct: Descuento (%) en 3 enteros y 2 decimales.(Largo Max 5)
 
-****DescuentoMonto**** Correspondiente al anterior. Totaliza todos los descuentos otorgados al ítem.(Largo Max 18)
+DescuentoMonto: Correspondiente al anterior. Totaliza todos los descuentos otorgados al ítem.(Largo Max 18)
 
-****RecargoPct**** Recargo (%) en 3 enteros y 2 decimales.(Largo Max 5)
+RecargoPct: Recargo (%) en 3 enteros y 2 decimales.(Largo Max 5)
 
-****RecargoMonto**** Correspondiente al anterior. Totaliza todos los recargos otorgados al ítem.(Largo Max 18)
+RecargoMonto: Correspondiente al anterior. Totaliza todos los recargos otorgados al ítem.(Largo Max 18)
 
-****CodImpAdic:**** Indica el código según tabla de códigos (Ver en Índice 4.- Codificación Tipos de Impuesto). (Largo Max 6)
+CodImpAdic: Indica el código según tabla de códigos (Ver en Índice 4.- Codificación Tipos de Impuesto). (Largo Max 6)
 
-****MontoItem:**** (Precio Unitario * Cantidad ) – Monto Descuento + Monto Recargo.(Largo Max 10)
+MontoItem: (Precio Unitario * Cantidad ) – Monto Descuento + Monto Recargo.(Largo Max 10)
 
 ## Fin Tag Detalle
 
 ## Tag DscRcgGlobal
 
-****IndExeDR**** Indica si el descuento o recargo afecta a ítems exentos o no afectos a IVA.(Largo Max 1)
+IndExeDR: Indica si el descuento o recargo afecta a ítems exentos o no afectos a IVA.(Largo Max 1)
 
-****NroLinDR:**** Número de descuento o recargo. De 1 a 20.
+NroLinDR: Número de descuento o recargo. De 1 a 20.
 
-****TpoMov:**** D(descuento) o R(recargo).
+TpoMov: D(descuento) o R(recargo).
 
-****GlosaDR**** Especificación de descuento o recargo.(Largo Max 45)
+GlosaDR: Especificación de descuento o recargo.(Largo Max 45)
 
-****TpoValor:****  Indica si es porcentaje o monto.
+TpoValor:  Indica si es porcentaje o monto.
 
-****ValorDR:**** Valor del descuento o recargo en 16 enteros y 2 decimales.
+ValorDR: Valor del descuento o recargo en 16 enteros y 2 decimales.
 
-****ValorDROtrMnda**** Valor en otra moneda.(Largo Max 18)
+ValorDROtrMnda: Valor en otra moneda.(Largo Max 18)
 
 ## Fin Tag DscRcgGlobal
 
 ## Tag Comisiones
 
-****TipoMovim**** C (comisión) u O (otros cargos).(Largo Max 1)
+TipoMovim: C (comisión) u O (otros cargos).(Largo Max 1)
 
-****NroLinCom**** Número de comisión u otro cargo.(De 1 a 20)
+NroLinCom: Número de comisión u otro cargo.(De 1 a 20)
 
-****Glosa**** Especificación de la comisión u otro cargo.(Largo Max 60)
+Glosa: Especificación de la comisión u otro cargo.(Largo Max 60)
 
-****ValComNeto**** Valor Neto de la comisión/otro cargo.(Largo Max 18)
+ValComNeto: Valor Neto de la comisión/otro cargo.(Largo Max 18)
 
-****ValComExe**** Valor Exento de la comisión/otro cargo.(Largo Max 18) 
+ValComExe: Valor Exento de la comisión/otro cargo.(Largo Max 18) 
 
-****ValComIVA**** Valor del IVA de la comisión/otros cargos.(Largo Max 18) 
+ValComIVA: Valor del IVA de la comisión/otros cargos.(Largo Max 18) 
 
 ## Fin Tag Comisiones
 
 ## Tag Referencia (Para Boletas Exentas o Afectas)
 
-****NroLinRef**** (Número de la referencia. De 1 a 40 )
+NroLinRef: (Número de la referencia. De 1 a 40 )
 
-****CodRef**** Codigo de referencia.(Largo Max 1)
+CodRef: Codigo de referencia.(Largo Max 1)
 
-****RazonRef**** Explicitar razón.(Largo Max 90)
+RazonRef: Explicitar razón.(Largo Max 90)
 
-****CodVndor**** Codigo vendedor.(Largo Max 8)
+CodVndor: Codigo vendedor.(Largo Max 8)
 
-****CodCaja**** Codigo caja.(Largo Max 8)
+CodCaja: Codigo caja.(Largo Max 8)
 
 ## Fin Tag Referencia
 
 ## Tag Referencia (Para los Demás Documentos)
-****NroLinRef**** (Número de la referencia. De 1 a 40)
+NroLinRef: (Número de la referencia. De 1 a 40)
 
-****TpoDocRef:**** Tipo de documento de referencia.(Largo Max 1)
+TpoDocRef: Tipo de documento de referencia.(Largo Max 1)
 
-****IndGlobal**** Tipo Documento de referencia.(Largo Max 1)
+IndGlobal: Tipo Documento de referencia.(Largo Max 1)
 
-****FolioRef:**** Folio de documento que referencia. Debe ser cero sólo si el documento tiene encendido el indicador de referencia global. Puede ser alfanumérico si se trata de un documento no tributario(rango 800).(Largo Max 18)
+FolioRef: Folio de documento que referencia. Debe ser cero sólo si el documento tiene encendido el indicador de referencia global. Puede ser alfanumérico si se trata de un documento no tributario(rango 800).(Largo Max 18)
 
-****RUTOtr**** Sólo si el documento de referencia es de tipo tributario y fue emitido por otro contribuyente 
+RUTOtr: Sólo si el documento de referencia es de tipo tributario y fue emitido por otro contribuyente 
 (Con guión y dígito verificador).(Largo Max 10)
 
-****IdAdicOtr**** Código de identificación adicional para uso libre.(Largo Max 20)
+IdAdicOtr: Código de identificación adicional para uso libre.(Largo Max 20)
  
-****FchRef:**** fecha de referencia del documento.(Largo Max 10)
+FchRef: fecha de referencia del documento.(Largo Max 10)
 
-****CodRef**** Código de referencia.(Largo Max 1) 
+CodRef: Código de referencia.(Largo Max 1) 
 
-****RazonRef:**** Explícitar razón de la referencia del documento.(Largo Max 90)
+RazonRef: Explícitar razón de la referencia del documento.(Largo Max 90)
 ## Fin Tag Referencia
 
 ## Tag Adjunto
  
-****TmstFirma:****  Fecha firmado del documento.
+TmstFirma:  Fecha firmado del documento.
 
-****MailEmisor:****  Correo donde se desea enviar el pdf una vez terminado el documento.
+MailEmisor: Correo donde se desea enviar el pdf una vez terminado el documento.
 
-****Observacion:**** agregar observaciones.
+Observacion: agregar observaciones.
 
-****Impresora:**** uta-nombre impresora.
+Impresora: uta-nombre impresora.
 
-****Copias:**** cantidad de copias que se desean imprimir.
+Copias: cantidad de copias que se desean imprimir.
 ## Fin Tag Adjunto
