@@ -325,15 +325,15 @@ Valor a pagar: Valor cobrado. Boletas= Valor total + Saldo anterior.(Largo Max 1
 # Separador de seccion ~ en la sexta linea.
 
 
-## linea 6
+## linea 6(Detalles)
 
-Comienzo tabla Codigo Item: Soporta una ocurrencia del par codigo - valor.
+Comienzo tabla Código Item: Soporta una ocurrencia del par codigo - valor.
 
-Tipo de codigo: Tipo de codificación utilizada standard, hasta 5 tipos de codigo.(Largo Max 10)
+Tipo de código: Tipo de codificación utilizada standard, hasta 5 tipos de codigo.(Largo Max 10)
 
-Codigo: Codigo del producto de acuerdo al tipo de codificación indicada en campo anterior(Largo Max 35)
+Código: Código del producto de acuerdo al tipo de codificación indicada en campo anterior(Largo Max 35)
 
-Indicador de Exencion: Indica si el servicio es exento o no afecto a impuesto o de monto no debe ser facturado.(Largo Max 1)
+Indicador de Exención: Indica si el servicio es exento o no afecto a impuesto o de monto no debe ser facturado.(Largo Max 1)
 
 Nombre del Item: Nombre del producto o servicio.(Largo Max 80)
 
@@ -356,7 +356,7 @@ Este valor es bruto (con IVA), excepto cuando el campo Indicador Montos Netos ti
 ### Dependiendo de la cantidad de productos el separador de sección ~ , se ubicara debajo del ultimo producto. Los siguientes separadores tambien cumplen con esta regla.
 
 
-## Linea 21 (Datos adjuntos) 
+## Datos adjuntos 
 
 Dato Adjunto 1: Dato Adjunto 1 (Dato se imprime en Zona del Recpetor del documento).
 
