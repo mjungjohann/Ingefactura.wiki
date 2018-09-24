@@ -34,38 +34,38 @@ El siguiente txt sera explicado campo por campo desde izquierda a derecha. Los c
 ## Campos
 
 ## linea 1 (datos del documento)
-****Tipo de documento:****  En este campo debe ir el tipo de documento que se desea enviar.(Largo Max 3)
+Tipo de documento:  En este campo debe ir el tipo de documento que se desea enviar.(Largo Max 3)
 
-****Folio del documento:**** En este campo debe ir el folio del documento.(Largo Max 10)
+Folio del documento: En este campo debe ir el folio del documento.(Largo Max 10)
 
-****Emisión contable :**** Fecha de emisión del documento. Formato de la fecha:  YYYY-MM-DD(año-mes-dia).(Largo Max 10)
+Emisión contable : Fecha de emisión del documento. Formato de la fecha:  YYYY-MM-DD(año-mes-dia).(Largo Max 10)
 
-****Indicador de No Rebaja:**** Sólo para Notas de Crédito que no tienen derecho a Rebaja del Débito.(Largo Max 1)
+Indicador de No Rebaja: Sólo para Notas de Crédito que no tienen derecho a Rebaja del Débito.(Largo Max 1)
 
-****Tipo de despacho:**** Indica si el despacho acompaña bienes/productos y si el despacho es por cuenta del vendedor o del comprador.(Largo Max 1)
+Tipo de despacho: Indica si el despacho acompaña bienes/productos y si el despacho es por cuenta del vendedor o del comprador.(Largo Max 1)
 
-****Indicador de traslado:**** Incluido en las guías de despacho para especificar el traslado de productos.(Largo Max 1)
+Indicador de traslado: Incluido en las guías de despacho para especificar el traslado de productos.(Largo Max 1)
 
-****Forma de pago:**** Indica en que forma se pagara.(Largo Max 1)
+Forma de pago: Indica en que forma se pagara.(Largo Max 1)
 
-****Fecha de vencimiento:**** Fecha de vencimiento del documento.  Formato de la fecha:  YYYY-MM-DD(año-mes-dia).(Largo Max 10)
+Fecha de vencimiento: Fecha de vencimiento del documento.  Formato de la fecha:  YYYY-MM-DD(año-mes-dia).(Largo Max 10)
 
 
 ## Linea 2 (datos emisor)
 
-****Rut emisor:**** En este campo va el Rut del emisor. Debe ir sin puntos y con guión.(Largo Max 10)
+Rut emisor: En este campo va el Rut del emisor. Debe ir sin puntos y con guión.(Largo Max 10)
 
-****Razón Social:**** Nombre por el cual se le conoce publicamente a la empresa.(Largo Max 100)
+Razón Social: Nombre por el cual se le conoce publicamente a la empresa.(Largo Max 100)
 
-****Giro del negocio**** Clasificación en a cual se clasifica su empresa de acuerdo a la actividad.(Largo Max 80)
+Giro del negocio: Clasificación en a cual se clasifica su empresa de acuerdo a la actividad.(Largo Max 80)
 
-****Código de actividad económica del emisor**** Código de actividad económica dado por el SII.(Largo Max 6)
+Código de actividad económica del emisor: Código de actividad económica dado por el SII.(Largo Max 6)
 
-****Sucursal:**** Sucursal donde se esta emitiendo el documento.(Largo Max 20)
+Sucursal: Sucursal donde se esta emitiendo el documento.(Largo Max 20)
 
-****Código sucursal:**** En este campo va el código de la sucursal inscrita en el SII.(Largo Max 9)
+Código sucursal: En este campo va el código de la sucursal inscrita en el SII.(Largo Max 9)
 
-****Dirección origen de la sucursal:**** Direccion donde se esta emitiendo el documento.(Largo Max 60)
+Dirección origen de la sucursal: Direccion donde se esta emitiendo el documento.(Largo Max 60)
 
 ****Comuna origen:**** Análogo de dirección origen de la comuna.(Largo Max 20)
 
