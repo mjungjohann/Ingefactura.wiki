@@ -1,5 +1,3 @@
-# Integración offline
-
 En este tipo de integración no es necesario tener conexión de internet permanentemente.
 Hay 2 opciones de integración de modo offline:
 
