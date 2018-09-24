@@ -1,21 +1,36 @@
 # Archivo de texto M
 
 ````java
- 3300000001292018-03-14 2          
-4297192-8 Luis AcuÒa                                                                                          Comercial                                                                       Riquelme 489                                                          SAN CARLOS          SAN CARLOS                                                                      
-96557910-996557910            Alimentos y Frutos SA                                                                               Agroindustria                           Lo Echevers 250                                                       SAN CARLOS          SAN CARLOS                                                                                                                                
-26866,00          0,00              19,005105,00           31971,00                                                      
-INT1      7802215303401                       Chocman 33gr                                                                    1,00                        C/U 126,05                                   126,05                          
-INT1      7802225587198                       Golpe 36g                                                                       1,00                        C/U 126,05                                   126,05                          
-INT1      7802408015081                       Galleta Carioca                                                                 1,00                        C/U 126,05                                   126,05                          
+ 3300000001272018-03-14 1          
+76494269-8 INGEFACTURA LTDA                                                                                   SERVICIOS INFORMATICOS                                                          PEDRO BANEN 0125                                                      PROVIDENCIA         SANTIAGO
+88888888-896557910            Alimentos y Frutos SA                                                                               Agroindustria                           Lo Echevers 250 - SAN CARLOS                                          SAN CARLOS          SAN CARLOS                                                                                                                                
+43536,00          0,00              19,008272,00           51808,00                                                      
+INT1      7802215303401                       Chocman 33gr                                                                    100,00                      C/U 126,05                                   12605,00                        
+INT1      7802225587198                       Golpe 36g                                                                       100,00                      C/U 126,05                                   12605,00                        
+INT1      7802408015081                       Galleta Carioca                                                                 100,00                      C/U 126,05                                   12605,00                        
 INT1      7802408015241                       Galleta Serranita                                                               1,00                        C/U 126,05                                   126,05                          
 INT1      7802225426381                       Chubi                                                                           1,00                        C/U 126,05                                   126,05                          
+INT1      7802900481032                       Jugos Nectar PiÒa                                                               1,00                        C/U 168,07                                   168,07                          
 INT1      7802408084292                       Cubanitos                                                                       1,00                        C/U 126,05                                   126,05                          
 INT1      7802225683050                       SELZ MINI CLAS BS.1X40X35G LEY                                                  1,00                        C/U 126,05                                   126,05                          
 INT1      77940131                            Turron Galleta 25 g                                                             1,00                        C/U 100,84                                   100,84                          
 INT1      7802225403443                       KEGOL FRUTILLA 12x48x432g.LEY                                                   1,00                        C/U 1378,15                                  1378,15                         
+INT1      7802900481131                       Nectar Durazno 200ml                                                            1,00                        C/U 168,07                                   168,07                          
 INT1      7802408011052                       Galletas Nonitas                                                                1,00                        C/U 126,05                                   126,05                          
-INT1      7802225683234                       SELZ MINI QUESO BS 1X40X35 LEY                                                  200,00                      C/U 126,05                                   25210,00                        
+INT1      7802225683234                       SELZ MINI QUESO BS 1X40X35 LEY                                                  1,00                        C/U 126,05                                   126,05                          
+INT1      7802900481063                       Nectar Naranja 200ml                                                            1,00                        C/U 168,07                                   168,07                          
+INT1      7802225680325                       MINI CONQUISTA 1X40X35G LEY                                                     1,00                        C/U 126,05                                   126,05                          
+INT1      7802225427289                       Mani Tifanys                                                                    1,00                        C/U 126,05                                   126,05                          
+INT1      070847009511                        Monster Energy 474 ml                                                           1,00                        C/U 1260,50                                  1260,50                         
+INT1      070847009535                        Monster Energy Lo Carb 473 ml                                                   1,00                        C/U 1260,50                                  1260,50                         
+INT1      070847009559                        Monster Ripp x06 Lat 473ml                                                      1,00                        C/U 1260,50                                  1260,50                         
+INT1      7613033458101                       Nescafe Cappuccino                                                              1,00                        C/U 294,12                                   294,12                          
+
+
+
+
+
+DPronto Pago (en efectivo)                    $1346,00           
 
 
 
@@ -25,24 +40,9 @@ INT1      7802225683234                       SELZ MINI QUESO BS 1X40X35 LEY    
 
 
 
+CINCUENTA Y UN MIL OCHOCIENTOS OCHO PESOS 00/100 M. N.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-TREINTA Y UN MIL NOVECIENTOS SETENTA Y UN PESOS 00/100 M. N.
-
-Según guia despacho 0003
+Segun detalle factura 126
 ````
 ## Fila 1 (ID Documento)
 
