@@ -11,24 +11,24 @@ En este sección se explicara el formato del único archivo xml, el cual posee 1
 			<FmaPago>2</FmaPago>
 		</IdDoc>
 		<Emisor>
-			<RUTEmisor>76518460-6</RUTEmisor>
-			<RznSoc>SERVICIOS INTEGRALES DE SEGURIDAD PRIVADA LIMITADA</RznSoc>
-			<GiroEmis>SERVICIOS INTEGRALES DE SEGURIDAD</GiroEmis>
-			<Acteco>726000</Acteco>
-			<DirOrigen>Quitalmahue N° 2202</DirOrigen>
-			<CmnaOrigen>Buin</CmnaOrigen>
-			<CiudadOrigen>Maipo</CiudadOrigen>
-			<CdgVendedor>cabello</CdgVendedor>
+			<RUTEmisor>76494269-8</RUTEmisor>
+			<RznSoc>INGEFACTURA LIMITADA</RznSoc>
+			<GiroEmis>EMPRESAS DE SERVICIOS INTEGRALES</GiroEmis>
+			<Acteco>749221</Acteco>
+			<DirOrigen>PEDRO BANNEN 0125</DirOrigen>
+			<CmnaOrigen>PROVIDENCIA</CmnaOrigen>
+			<CiudadOrigen>SANTIAGO</CiudadOrigen>
+			<CdgVendedor>INGEFACTURA</CdgVendedor>
 		</Emisor>
 		<RUTMandante>1-9</RUTMandante>
 		<Receptor>
 			<RUTRecep>88888888-8</RUTRecep>
-			<RznSocRecep>EMPRESA PRUEBAS 8AAASSSSS</RznSocRecep>
-			<GiroRecep>VENTA AL POR MAYOR DE MUEBLES</GiroRecep>
-			<Contacto>999</Contacto>
-			<DirRecep>SIN DIRECCION</DirRecep>
-			<CmnaRecep>NONE</CmnaRecep>
-			<CiudadRecep>NONE</CiudadRecep>
+			<RznSocRecep>EMPRESA DE PRUEBA</RznSocRecep>
+			<GiroRecep>GIRO</GiroRecep>
+			<Contacto>correo@deprueba.cl</Contacto>
+			<DirRecep>O´HIGINNS</DirRecep>
+			<CmnaRecep>COMUNA</CmnaRecep>
+			<CiudadRecep>SANTIAGO</CiudadRecep>
 		</Receptor>
 		<RUTSolicita>0-0</RUTSolicita>
 		<Transporte>
