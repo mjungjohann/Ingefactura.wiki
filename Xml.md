@@ -1,5 +1,5 @@
 En este sección se explicara el formato del único archivo xml, el cual posee 1 variante en el caso de que usted no desee controlar el numero de folio usted solo debe dejar ese campo vacío, en el caso contrario usted debe ingresarlo. 
-
+https://github.com/mjungjohann/Ingefactura/blob/master/Ejemplo.xml
 ````java
 <?xml version="1.0" encoding="ISO-8859-1"?>
 <Documento>
