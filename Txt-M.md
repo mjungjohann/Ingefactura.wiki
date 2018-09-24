@@ -129,25 +129,25 @@ Monto Item: Fila:5 ,Columna:200 ,Largo:18.
 ## Descuento/Recarga Global
 ## Fila 30
 
-****Tipo de Movimiento: Fila:30 ,Columna:1 ,Largo:1.
+Tipo de Movimiento: Fila:30 ,Columna:1 ,Largo:1.
 
-****Glosa Descripción:**** Fila:30 ,Columna:2 ,Largo:45.
+Glosa Descripción: Fila:30 ,Columna:2 ,Largo:45.
 
-****Tipo de Valor:**** Fila:30 ,Columna:47 ,Largo:1.
+Tipo de Valor: Fila:30 ,Columna:47 ,Largo:1.
 
-****Valor:**** Fila:30 ,Columna:48 ,Largo:18.
+Valor: Fila:30 ,Columna:48 ,Largo:18.
 
 ## Referencia
 ## Fila 35
 
-****Tipo Documento Referencia:**** Fila:35 ,Columna:1 ,Largo:3.
+Tipo Documento Referencia: Fila:35 ,Columna:1 ,Largo:3.
 
-****Indicador de referencia Global:****  Fila:35 ,Columna:4 ,Largo:1.
+Indicador de referencia Global:  Fila:35 ,Columna:4 ,Largo:1.
 
-****Folio de Referencia:****  Fila:35 ,Columna:5 ,Largo:18.
+Folio de Referencia:  Fila:35 ,Columna:5 ,Largo:18.
 
-****Fecha del documento de referencia:**** Fila:35 ,Columna:23 ,Largo:10.
+Fecha del documento de referencia: Fila:35 ,Columna:23 ,Largo:10.
 
-****Código de referencia****  Fila:35 ,Columna:33 ,Largo:1.
+Código de referencia: Fila:35 ,Columna:33 ,Largo:1.
 
-****Razón de Referencia:****  Fila:35 ,Columna:34 ,Largo:90.
+Razón de Referencia:  Fila:35 ,Columna:34 ,Largo:90.
