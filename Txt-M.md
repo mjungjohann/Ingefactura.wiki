@@ -42,63 +42,63 @@ INT1      7802225683234                       SELZ MINI QUESO BS 1X40X35 LEY    
 
 TREINTA Y UN MIL NOVECIENTOS SETENTA Y UN PESOS 00/100 M. N.
 
-Segun guia despacho 0003
+Según guia despacho 0003
 ````
 ## Fila 1 (ID Documento)
 
-****Tipo de Documento:**** Fila: 1, Columna: 1 ,Largo: 3.
+Tipo de Documento: Fila: 1, Columna: 1 ,Largo: 3.
 
-****Folio:****  Fila: 1,Columna: 4,Largo: 10.
+Folio:  Fila: 1,Columna: 4,Largo: 10.
 
-****Fecha de Emisión:****  Fila: 1 , Columna: 14, Largo: 10.
+Fecha de Emisión:  Fila: 1 , Columna: 14, Largo: 10.
 
-****Ind Traslado:****  Fila: 1 , Columna: 24, Largo: 1.
+Ind Traslado:  Fila: 1 , Columna: 24, Largo: 1.
 
-****Forma de pago:****  Fila: 1, Columna: 25,Largo: 1.
+Forma de pago:  Fila: 1, Columna: 25,Largo: 1.
 
-****Fecha de Vencimiento:****  Fila: 1, Columna: 26, Largo : 10.
+Fecha de Vencimiento:  Fila: 1, Columna: 26, Largo : 10.
 
 ## Fila 2 (Emisor)
 
-****Rut Emisor:****  Fila: 2, Columna: 1,Largo: 10.
+Rut Emisor:  Fila: 2, Columna: 1,Largo: 10.
 
-****Razón Social:**** Fila:2, Columna: 11,Largo:100.
+Razón Social: Fila:2, Columna: 11,Largo:100.
 
-****Giro Emisión:**** Fila:2, Columna:111,Largo:80.
+Giro Emisión: Fila:2, Columna:111,Largo:80.
 
-****Dirección Origen:**** Fila:2 ,Columna:191, Largo:70.
+Dirección Origen: Fila:2 ,Columna:191, Largo:70.
 
-****Comuna Origen:**** Fila:2 , Columna:261 , Largo:20.
+Comuna Origen: Fila:2 , Columna:261 , Largo:20.
 
-****Ciudad Origen:****  Fila: 2, Columna:281, Largo: 20.
+Ciudad Origen:  Fila: 2, Columna:281, Largo: 20.
 
-****Código Vendedor:**** Fila: 2, Columna:301, Largo: 60.
+Código Vendedor: Fila: 2, Columna:301, Largo: 60.
 
 ## Fila 3 (Receptor)
 
-****Rut Receptor:**** Fila:3, Columna:1 ,Largo: 10.
+Rut Receptor: Fila:3, Columna:1 ,Largo: 10.
 
-****Código Interno Receptor:**** Fila:3, Columna:11,Largo:20.
+Código Interno Receptor: Fila:3, Columna:11,Largo:20.
 
-****Razón social Receptor:****  Fila:3,Columna:31,Largo:100.
+Razón social Receptor: Fila:3,Columna:31,Largo:100.
 
-****Giro Recepción:****  Fila:3,Columna:131,Largo:40.
+Giro Recepción:  Fila:3,Columna:131,Largo:40.
 
-****Dirección Recepción:****  Fila:3, Columna:171, Largo:70.
+Dirección Recepción:  Fila:3, Columna:171, Largo:70.
 
-****Comuna Recepción****  Fila:3, Columna:241,Largo:20.
+Comuna Recepción:  Fila:3, Columna:241,Largo:20.
 
-****Ciudad Recepción****  Fila:3,Columna:261,Largo:20.
+Ciudad Recepción: Fila:3,Columna:261,Largo:20.
 
 ## Linea 4 (totales)
 
-****Monto Neto:**** Fila:4,Columna:1,Largo:18.
+Monto Neto: Fila:4,Columna:1,Largo:18.
 
-****Monto Exento:**** Fila:4 ,Columna:19 ,Largo:18.
+Monto Exento: Fila:4 ,Columna:19 ,Largo:18.
 
-****Tasa IVA:**** Fila:4 ,Columna:37 ,Largo:5.
+Tasa IVA: Fila:4 ,Columna:37 ,Largo:5.
 
-****IVA:****  Fila:4 ,Columna:42 ,Largo:18.
+IVA:  Fila:4 ,Columna:42 ,Largo:18.
 
 ****Monto Total:**** Fila:4 ,Columna:60 ,Largo:18.
 
