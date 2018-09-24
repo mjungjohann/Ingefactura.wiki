@@ -14,7 +14,7 @@ En este sección se explicara el formato del único archivo xml, el cual posee 1
 			<RUTEmisor>76518460-6</RUTEmisor>
 			<RznSoc>SERVICIOS INTEGRALES DE SEGURIDAD PRIVADA LIMITADA</RznSoc>
 			<GiroEmis>SERVICIOS INTEGRALES DE SEGURIDAD</GiroEmis>
-			<Acteco>749221</Acteco>
+			<Acteco>726000</Acteco>
 			<DirOrigen>Quitalmahue N° 2202</DirOrigen>
 			<CmnaOrigen>Buin</CmnaOrigen>
 			<CiudadOrigen>Maipo</CiudadOrigen>
