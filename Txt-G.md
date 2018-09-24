@@ -35,94 +35,94 @@ El siguiente txt sera explicado campo por campo desde izquierda a derecha. Los c
 
 ##  Encabezado
 
-****Tipo de documento Electrónico:**** Es el Nº del tipo de documento codificado por el SII.(Largo Max 3)
+Tipo de documento Electrónico: Es el Nº del tipo de documento codificado por el SII.(Largo Max 3)
 
-****Folio:**** Numero del folio del documento.(Largo Max 10)
+Folio: Numero del folio del documento.(Largo Max 10)
 
-****Fecha de emisión:**** fecha de emisión del documento. Formato del la fecha: "AAAA-MM-DD"(año-mes-dia).(Largo Max 10)
+Fecha de emisión: fecha de emisión del documento. Formato del la fecha: "AAAA-MM-DD"(año-mes-dia).(Largo Max 10)
 
-****Tipo de Despacho:**** ****Este campo solo es valido para guia de despacho(si no lo es, se debe dejar con valor 0)**** .Este campo indica si el documento acompaña bienes y de parte del vendedor o del comprador.(Largo Max 1)
+Tipo de Despacho: Este campo solo es valido para guia de despacho(si no lo es, se debe dejar con valor 0) .Este campo indica si el documento acompaña bienes y de parte del vendedor o del comprador.(Largo Max 1)
 
-****Indicador de traslado:**** Este campo solo es valido para guías de despacho(si no lo es, se debe dejar con valor 0).(Largo Max 1)
+Indicador de traslado: Este campo solo es valido para guías de despacho(si no lo es, se debe dejar con valor 0).(Largo Max 1)
 
-****Rut del receptor:**** Este campo es correspondiente al rut del cliente.(Largo Max 10)
+Rut del receptor: Este campo es correspondiente al rut del cliente.(Largo Max 10)
 
-****Razón social del receptor:**** Este campo debe ir la razón social del cliente.(Largo Max 100)
+Razón social del receptor: Este campo debe ir la razón social del cliente.(Largo Max 100)
 
-****Giro del receptor:**** Este campo se llena con el giro de la empresa.(Largo Max 80)
+Giro del receptor: Este campo se llena con el giro de la empresa.(Largo Max 80)
 
-****Dirección del receptor:**** Este campo se llena con la dirección legal del cliente(registrada en el SII).(Largo Max 60)
+Dirección del receptor: Este campo se llena con la dirección legal del cliente(registrada en el SII).(Largo Max 60)
 
-****Comuna del receptor:****  Este campo se llena con la comuna legal del cliente(Registrada en el SII).(Largo Max 20)
+Comuna del receptor:  Este campo se llena con la comuna legal del cliente(Registrada en el SII).(Largo Max 20)
 
-****Ciudad del receptor:****  Este campo se llena con la ciudad legal del cliente(Registrada en el SII).(Largo Max 20)
+Ciudad del receptor:  Este campo se llena con la ciudad legal del cliente(Registrada en el SII).(Largo Max 20)
 
-****Email del receptor:****  Este campo corresponde a la dirección de correo electrónico del cliente, a la cual sera enviado el documento electrónico después de que se genere.(Largo Max 80)
+Email del receptor:  Este campo corresponde a la dirección de correo electrónico del cliente, a la cual sera enviado el documento electrónico después de que se genere.(Largo Max 80)
 
 ## Totales 
 
-****Porcentaje de descuento total:**** Siempre dejar valor en 0.(Dejar valor en 0)
+Porcentaje de descuento total: Siempre dejar valor en 0.(Dejar valor en 0)
 
-****Descuento Afecto:**** Suma de valores total de ítems afectos - descuentos globales + recargos globales (Asignados a ítems afectos).(Largo Max 18)
+Descuento Afecto: Suma de valores total de ítems afectos - descuentos globales + recargos globales (Asignados a ítems afectos).(Largo Max 18)
 
-****Porcentaje recargo total:**** Siempre dejar valor en 0.(Dejar valor en 0)
+Porcentaje recargo total: Siempre dejar valor en 0.(Dejar valor en 0)
 
-****Valor recargo total:**** Siempre dejar valor en 0.(Dejar valor en 0)
+Valor recargo total: Siempre dejar valor en 0.(Dejar valor en 0)
 
-****Monto neto:**** Suma de valores total de ítems afectos -descuentos globales + recargos globales (Asignados a ítems afectos).(Largo Max 18)
+Monto neto: Suma de valores total de ítems afectos -descuentos globales + recargos globales (Asignados a ítems afectos).(Largo Max 18)
 
-****Monto Exento:**** Suma de valores total de ítems no afectos o exentos -descuentos globales + recargos globales (Asignados a ítems exentos o no afectos).(Largo Max 18)
+Monto Exento: Suma de valores total de ítems no afectos o exentos -descuentos globales + recargos globales (Asignados a ítems exentos o no afectos).(Largo Max 18)
 
-****Tasa de IVA:**** Tasa de IVA.(Largo Max 5)
+Tasa de IVA: Tasa de IVA.(Largo Max 5)
 
-****IVA:****  En este campo va el valor del iva del documento, su valor deber ser entro 0 y 999.999.999.999.999.
+IVA:  En este campo va el valor del IVA del documento, su valor deber ser entro 0 y 999.999.999.999.999.
 
-****Monto total:**** Monto total del documento.(Largo Max 18)
+Monto total: Monto total del documento.(Largo Max 18)
 
-****Retención:**** Siempre dejar valor en 0.(Dejar valor 0)
+Retención: Siempre dejar valor en 0.(Dejar valor 0)
 
-****Total otros impuestos:**** Total de los impuesto. No cuenta el IVA.(Largo Max 18)
+Total otros impuestos: Total de los impuesto. No cuenta el IVA.(Largo Max 18)
 
 
 ## Detalle
 
-****Numero de Linea:**** Es el numero de la linea, se detalla de 1 a 60(maxímo de productos).
+Numero de Linea: Es el numero de la linea, se detalla de 1 a 60(maxímo de productos).
 
-****Código:**** En este campo debe llenarse el Código del producto el cual maneja la empresa.(Largo Max 35)
+Código: En este campo debe llenarse el Código del producto el cual maneja la empresa.(Largo Max 35)
 
-****Descripción****  Este campo debe ser llenado con la descripción del producto antes mencionado.(Largo Max 1000)
+Descripción:  Este campo debe ser llenado con la descripción del producto antes mencionado.(Largo Max 1000)
 
-****Cantidad:****  En este campo se debe ingresar la cantidad del producto.(Largo Max 18)
+Cantidad:  En este campo se debe ingresar la cantidad del producto.(Largo Max 18)
 
-****Precio:****  Este campo debe ser llenado con el precio unitario del producto/Item (expresado en pesos).(Largo Max 18)
+Precio:  Este campo debe ser llenado con el precio unitario del producto/Item (expresado en pesos).(Largo Max 18)
 
-****Porcentaje descuento:**** El porcentaje de descuento es la cantidad de descuento que se hará al producto actual.(Largo Max 5)
+Porcentaje descuento: El porcentaje de descuento es la cantidad de descuento que se hará al producto actual.(Largo Max 5)
 
-****Valor de Descuento:**** Es el valor de descuento de cada producto/Item.(Largo Max 18)
+Valor de Descuento: Es el valor de descuento de cada producto/Item.(Largo Max 18)
 
-****Porcentaje Recargo:**** Este campo debe ser llenado con el porcentaje de recargo.(Largo Max 5)
+Porcentaje Recargo: Este campo debe ser llenado con el porcentaje de recargo.(Largo Max 5)
 
-****Valor Recargo:**** Este campo debe ser llenado con el valor de recargo.(Largo Max 18)
+Valor Recargo: Este campo debe ser llenado con el valor de recargo.(Largo Max 18)
 
-****Valor Exento:**** Campo no habilitado dejar vacío.
+Valor Exento: Campo no habilitado dejar vacío.
 
-****Valor:****  En este campo debe ingresarse el valor del item.(Largo Max 18)
+Valor: En este campo debe ingresarse el valor del item.(Largo Max 18)
 
-****Tipo de Código:****  Campo no habilitado dejar vacío.
+Tipo de Código: Campo no habilitado dejar vacío.
 
-****Unidad de medida:**** En este campo se debe ingresar la unidad de medida del producto,si no posee una unidad de medida definida se debe colar tipo UN.(Largo Max 4)
+Unidad de medida: En este campo se debe ingresar la unidad de medida del producto,si no posee una unidad de medida definida se debe colar tipo UN.(Largo Max 4)
 
-****Descripción Larga:**** Campo no habilitado dejar vacío.
+Descripción Larga: Campo no habilitado dejar vacío.
 
 ## ImpuestoRetencion
 
-****Numero de la linea de impuesto Retención:**** en este campo se ingresa el numero de la linea de detalle a la cual se asociara el impuesto el retención.(Largo Max 2)
+Numero de la linea de impuesto Retención: en este campo se ingresa el numero de la linea de detalle a la cual se asociara el impuesto el retención.(Largo Max 2)
 
-****Código de impuesto o retención****  Este campo debe ser llenado con el código de impuesto o retención.(Largo Max 3)
+Código de impuesto o retención:  Este campo debe ser llenado con el código de impuesto o retención.(Largo Max 3)
 
-****Código producto cambio sujeto:**** Este campo corresponde al código producto cambio sujeto,Solo se debe llenar si se aplica para retenciones, en caso de impuestos este campo se debe dejar vació. (Largo Max 35)
+Código producto cambio sujeto: Este campo corresponde al código producto cambio sujeto,Solo se debe llenar si se aplica para retenciones, en caso de impuestos este campo se debe dejar vació. (Largo Max 35)
 
-****Monto:**** Este campo se debe llenar con el monto del impuesto.(Largo Max 18)
+Monto: Este campo se debe llenar con el monto del impuesto.(Largo Max 18)
 
 ## Referencia
 
