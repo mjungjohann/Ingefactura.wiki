@@ -50,6 +50,9 @@
 47~apm@ingemax.com
 48~58264
 ````
+[Descargar ejemplo](https://develop.ingefactura.cl/Ejemplos/txt_f.zip)
+
+
 El siguiente documento será explicado desde la linea 1(No confundir con el primer numero de la izquierda).
 
 
