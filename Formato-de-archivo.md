@@ -9,7 +9,7 @@ Para su comodidad existen 5 formatos de documentos
 
 ## xml
 
-[xml](https://github.com/mjungjohann/Ingefactura/wiki/Xml)
+* [xml](https://github.com/mjungjohann/Ingefactura/wiki/Xml)
  
 
 Cada campo posee una cantidad de caracteres máxima. Si usted ingresa mas de la cantidad permitida el campo será cortado.
