@@ -1,13 +1,15 @@
 Para su comodidad existen 5 formatos de documentos 
-## Txt
+## txt
 
 
-* [Txt A](https://github.com/mjungjohann/Ingefactura/wiki/Txt-A) 
-* [Txt G](https://github.com/mjungjohann/Ingefactura/wiki/Txt-G) 
-* [Txt M](https://github.com/mjungjohann/Ingefactura/wiki/Txt-M) 
-* [Txt F](https://github.com/mjungjohann/Ingefactura/wiki/Txt-F)
+* [txt A](https://github.com/mjungjohann/Ingefactura/wiki/Txt-A) 
+* [txt G](https://github.com/mjungjohann/Ingefactura/wiki/Txt-G) 
+* [txt M](https://github.com/mjungjohann/Ingefactura/wiki/Txt-M) 
+* [txt F](https://github.com/mjungjohann/Ingefactura/wiki/Txt-F)
 
-[Xml](https://github.com/mjungjohann/Ingefactura/wiki/Xml)
+## xml
+
+[xml](https://github.com/mjungjohann/Ingefactura/wiki/Xml)
  
 
 Cada campo posee una cantidad de caracteres máxima. Si usted ingresa mas de la cantidad permitida el campo será cortado.
