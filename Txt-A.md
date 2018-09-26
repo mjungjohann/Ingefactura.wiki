@@ -25,6 +25,9 @@ D|DESCUENTO|$|15360|0|}
 \
 ````
 
+[Descargar Ejemplos](https://develop.ingefactura.cl/Ejemplos/txt_a.zip)
+
+
 El siguiente txt sera explicado campo por campo desde izquierda a derecha. Los campos están separados por el caracter | , antes y después de este caracter debe haber un dato.
 
 # Ejemplo factura electronica
