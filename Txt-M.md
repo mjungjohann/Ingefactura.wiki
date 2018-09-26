@@ -42,7 +42,7 @@ DPronto Pago (en efectivo)                    $1346,00
 
 CINCUENTA Y UN MIL OCHOCIENTOS OCHO PESOS 00/100 M. N.
 
-Segun detalle factura 126
+Según detalle factura 126
 ````
 
 [Descargar ejemplos](https://develop.ingefactura.cl/Ejemplos/txt_m.zip)
