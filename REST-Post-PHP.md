@@ -1,4 +1,3 @@
-# Ejemplo POST Rest en php
 
 ## Seguridad
 
