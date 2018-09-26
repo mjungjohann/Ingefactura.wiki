@@ -1,4 +1,4 @@
-# Comenzando a utilizar API SOAP
+
 ## Seguridad
 
 Para poder acceder al web service SOAP es necesaria el uso de una contraseña la cual debe ser pedida al equipo de soporte de ingefactura (soporte@ingefactura.cl).
