@@ -28,6 +28,9 @@ SUPERVISOR;
 7;;
 8;;
 ````
+[Descargar ejemplos](https://develop.ingefactura.cl/Ejemplos/txt_g.zip)
+
+
 El siguiente txt sera explicado campo por campo desde izquierda a derecha. Los campos están separados por el caracter ;(punto y coma).
 
 ##  Encabezado
