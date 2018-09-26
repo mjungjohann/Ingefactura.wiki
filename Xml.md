@@ -137,6 +137,9 @@ En este sección se explicara el formato del único archivo xml, el cual posee 1
 	</Referencia>
 </Documento>
 ````
+[Descargar ejemplos](https://develop.ingefactura.cl/Ejemplos/xml.zip)
+
+
 
 Al generar este tipo de documento usted tiene 2 opciones
 1: Dejar el folio vacío y nosotros nos encargamos de indicar el numero del folio.
