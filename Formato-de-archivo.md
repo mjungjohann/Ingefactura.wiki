@@ -7,7 +7,7 @@ Para su comodidad existen 5 formatos de documentos
 * [Txt M](https://github.com/mjungjohann/Ingefactura/wiki/Txt-M) 
 * [Txt F](https://github.com/mjungjohann/Ingefactura/wiki/Txt-F)
 
-## Xml
+[Xml](https://github.com/mjungjohann/Ingefactura/wiki/Xml)
  
 
 Cada campo posee una cantidad de caracteres máxima. Si usted ingresa mas de la cantidad permitida el campo será cortado.
