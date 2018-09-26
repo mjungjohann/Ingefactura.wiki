@@ -44,6 +44,9 @@ CINCUENTA Y UN MIL OCHOCIENTOS OCHO PESOS 00/100 M. N.
 
 Segun detalle factura 126
 ````
+
+[Descargar ejemplos](https://develop.ingefactura.cl/Ejemplos/txt_m.zip)
+
 ## Fila 1 (ID Documento)
 
 Tipo de Documento: Fila: 1, Columna: 1 ,Largo: 3.
