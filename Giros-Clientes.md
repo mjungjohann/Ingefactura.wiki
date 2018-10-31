@@ -68,7 +68,7 @@ Url: http://localhost:8080/Rest2/webresources/dto.clientegirodto/Client/{id}/gir
 
 En este metodo get se retornara el giro con el id enviado por lo cual en la url debe enviar tanto el id del cliente al cual pertenece el giro ademas del id del giro.
 
-## Get(General de 1 id)
+## Get(General)
 
 Url: http://localhost:8080/Rest2/webresources/dto.clientegirodto/Client/{id}/giro
 
