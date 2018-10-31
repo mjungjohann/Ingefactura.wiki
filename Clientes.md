@@ -109,24 +109,24 @@ Este metodo get retornara el cliente con todos las datos adicionales.
 
 ## Get(Single/id)
 
-Url: http://localhost:8080/Rest2/webresources/dto.productodto/single/{id}
+Url: http://localhost:8080/Rest2/webresources/dto.clientedto/single/{id}
 
 Este metodo get retornara el cliente sin los datos adicionales. 
 
 ## Get(Full)
 
-Url: http://localhost:8080/Rest2/webresources/dto.productodto
+Url: http://localhost:8080/Rest2/webresources/dto.clientedto
 
 Este metodo get retornara a todos los clientes asociados a su empresa con sus datos adicionales.
 
 ## Get(Single)
 
-Url: http://localhost:8080/Rest2/webresources/dto.productodto
+Url: http://localhost:8080/Rest2/webresources/dto.clientedto
 
 Este metodo get retornara a todos los clientes asociados a su empresa sin sus datos adicionales.
 
 ## Get(Count)
 
-Url: http://localhost:8080/Rest2/webresources/dto.productodto/count
+Url: http://localhost:8080/Rest2/webresources/dto.clientedto/count
 
 Este metodo get retornara la cantidad de clientes que están asociadas a la empresa.
