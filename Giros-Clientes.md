@@ -75,4 +75,4 @@ Url: http://localhost:8080/Rest2/webresources/dto.clientegirodto/Client/{id}/gir
 {id} = este campo debe ser remplazado por el id del cliente de los giros que desea ver.
 
 
-En este metodo get se retornaran los giros con el id enviado por lo cual en la url debe enviar el id del cliente del cual se desean visualizar sus giros
+En este metodo get se retornaran los giros con el id enviado por lo cual en la url debe enviar el id del cliente del cual se desean visualizar sus giros.
