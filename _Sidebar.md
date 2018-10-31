@@ -16,6 +16,7 @@
 * [Clientes Sucursales](https://github.com/mjungjohann/Ingefactura/wiki/Cliente-Sucursal)
 * [Clientes Lista de Precios](https://github.com/mjungjohann/Ingefactura/wiki/Lista-de-Precios)
 * [Empresa Giros](https://github.com/mjungjohann/Ingefactura/wiki/Empresa-Giros)
+* [Empresa Sucursal](https://github.com/mjungjohann/Ingefactura/wiki/Empresa-Sucursal)
 * [Producto](https://github.com/mjungjohann/Ingefactura/wiki/Producto)
 * [Productos Categorías](https://github.com/mjungjohann/Ingefactura/wiki/Categoria-de-Productos)
 * [Producto Precio](https://github.com/mjungjohann/Ingefactura/wiki/Producto-Precio)
