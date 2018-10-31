@@ -97,7 +97,7 @@ Url: http://localhost:8080/Rest2/webresources/dto.clientedto/{id}
 
 {id} = este campo debe ser remplazado por el id del cliente que desea modificar.
 
-En el metodo Put debe enviar el producto con los datos que desea cambiar.
+En el metodo Put debe enviar el cliente con los datos que desea cambiar.
 
 ## Get(Full/id)
 
