@@ -1,4 +1,4 @@
-![Ingefactura](http://www.ingefactura.cl/descarga/Logo_sin_icono.png)
+![Ingefactura](https://docs.ingefactura.cl/logo/logo_igf.png)
 
 # **Ingefactura Api**
 
