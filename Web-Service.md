@@ -35,7 +35,20 @@ La respuesta de este web service es la siguiente
 * **folio:** folio del documento
 
 ## getDocbyId
-Este meotodo devuelve el documento completo (XML) 
+Este meotodo devuelve el documento completo (XML) para su descarga y procesamiento. se deben enviar los siguientes parametros los cuales se indican en ele ejemplo
+
+```xml
+<getDocbyId>
+   <rut>76494269</rut>
+   <dv>8</dv>
+   <token>token</token>
+   <id>1236127</id>
+</getDocbyId>
+```
+* **rut:** rut del cliente en ingefactura
+* **dv:** digito verificador
+* **token:** token correspondiente al cliente en ingefactura
+* **id:* id del documento en  ingefactura
 
 ```xml
 <?xml version="1.0" encoding="ISO-8859-1"?>
