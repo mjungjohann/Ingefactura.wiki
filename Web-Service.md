@@ -135,3 +135,33 @@ Este metódo entrega el pdf en formato Base64 del documento seleccionado segun l
 * **id:** id del documento en ingefactura el cual se quiere solicitar su pdf
 
 
+## sendRespSII
+
+Metodo para dar acuse de recibo a los documentos recibidos en el SII. Estos documentos pueden haber o no llegado a la casilla de intercambio de Ingefactura
+
+```xml
+<sendRespSII>
+   <rut>?</rut>
+   <dv>?</dv>
+   <pass>?</pass>
+   <rutDte>?</rutDte>
+   <tipodte>?</tipodte>
+   <folio>?</folio>
+   <accion>?</accion>
+   <motivo>?</motivo>
+</sendRespSII>
+```
+* **rut:** Rut empresa cliente ingefactura (en este caso es la empresa receptora del documento)  
+* **dv:**  Digito verificador del cliente ingefactura 
+* **token:** Token/Password del cliente Ingefactura
+* **rutDte:** Rut Completo del Emisor del documento
+* **tipodte:** Tipo de documento a recepcionar
+* **folio:** Folio del documento a recepcionar
+* **accion:** Acción a realizar (1 - Aceptar ; 2 - Rechazar) Solo se debe enviar el número
+* **motivo:** En caso de rechazo se puede argumentar un motivo
+
+
+
+
+## sendDte
+Metodo de emisión de documentos tributarios los cuales son enviados al SII
