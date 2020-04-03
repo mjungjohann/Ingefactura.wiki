@@ -16,16 +16,16 @@ store-code:"tuCodigoDeTienda"
 Authorization:"tuCodigoDeAutorizacion"
 ```
 # Endpoint General
-[https://www.develop.ingefactura.cl/wsRest/igf/{NombreEndpoint}](https://www.develop.ingefactura.cl/wsRest/igf/)
-
-El url y su endpoint es el siguiente
-[https://www.develop.ingefactura.cl/wsRest/igf/emision](https://www.develop.ingefactura.cl/wsRest/igf/emision)  
-_Proximamente "emision" será reeemplazado por notapedido o preventa_
-
-Se debe tener 
-
+La dirección para el general es la siguiente:  
+[https://www.develop.ingefactura.cl/wsRest/web/igf/{NombreEndpoint}](https://www.develop.ingefactura.cl/wsRest/web/igf/)  
+**NombreEndpoint** debe ser reemplazado por el método a utilizar. Estos serán detallados a continuación.
 
 # Notas de Pedido
+## Endpoint Notas de Pedido
+El siguiente es el enlace para realizar/consultar las notas de pedido:  
+[https://www.develop.ingefactura.cl/wsRest/web/igf/emision](https://www.develop.ingefactura.cl/wsRest/web/igf/emision)    
+_Proximamente "emision" será reeemplazado por notapedido o preventa_ 
+
 ## Estructura de una Nota de Pedido
 
 La estructura es similar a la de un documento de Ingefactura, pero la diferenciamos debido a que esta tiene un foliaje realizado por ingefactura y no entregado por el Sii. 
@@ -81,5 +81,18 @@ La estructura es similar a la de un documento de Ingefactura, pero la diferencia
     },
     "idSucursal": { "idSucursal": "497" }
   }
+}
+```
+## Post de una Nota de Pedido
+
+```json
+{
+"CdgResp": 1,
+"DscResp": "Documento Generado Ok! -Sin XML",
+"TrackId": 1237122,
+"numPedido": 70,
+"Url": "https://develop.ingefactura.cl/PortalPagos/web/com/doc/RTi4OErVBou1kgz8L2Oj5SUfUOstNpuN69kruG9-9r0=",
+"Folio": 6504,
+"TipoDTE": 802
 }
 ```
