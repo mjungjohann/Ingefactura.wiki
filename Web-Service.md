@@ -2,12 +2,12 @@
 ## getListaDoc
 Este metodo del webservice wsDte tiene la finalidad de mostrar una lista de los documentos que no se han sido requeridos o descargados por clientes externos. Los parametros que solicita este web service son los siguientes:
 ```xml
-<ser:getListaDoc>
+<getListaDoc>
    <rut></rut> <!–Rut de la empresa o cliente ingefactura ->
    <dv></dv> <!–Digito Verificador de la empresa o cliente ingefactura->
    <token></token> <!–Token proporcionado por el Ingefactura ->
    <compra_venta></compra_venta> <!– "compra" o "venta", parametro de peticion de documentos de compra o de venta ->
-</ser:getListaDoc>
+</getListaDoc>
 ```  
 La respuesta de este web service es la siguiente
  
@@ -159,8 +159,6 @@ Metodo para dar acuse de recibo a los documentos recibidos en el SII. Estos docu
 * **folio:** Folio del documento a recepcionar
 * **accion:** Acción a realizar (1 - Aceptar ; 2 - Rechazar) Solo se debe enviar el número
 * **motivo:** En caso de rechazo se puede argumentar un motivo
-
-
 
 
 ## sendDte
