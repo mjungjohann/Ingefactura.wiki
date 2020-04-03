@@ -48,7 +48,7 @@ Este meotodo devuelve el documento completo (XML) para su descarga y procesamien
 * **rut:** rut del cliente en ingefactura
 * **dv:** digito verificador
 * **token:** token correspondiente al cliente en ingefactura
-* **id:* id del documento en  ingefactura
+* **id:** id del documento en  ingefactura
 
 ```xml
 <?xml version="1.0" encoding="ISO-8859-1"?>
@@ -122,10 +122,10 @@ Este meotodo devuelve el documento completo (XML) para su descarga y procesamien
 Este metódo entrega el pdf en formato Base64 del documento seleccionado segun la id en ingefactura
 ```xml
 <getPdfbyId>
-   <rut>?</rut>
-   <dv>?</dv>
-   <token>?</token>
-   <id>?</id>
+   <rut>76494269</rut>
+   <dv>8</dv>
+   <token>???????</token>
+   <id>12345</id>
 </getPdfbyId>
 ``` 
 
@@ -141,14 +141,14 @@ Metodo para dar acuse de recibo a los documentos recibidos en el SII. Estos docu
 
 ```xml
 <sendRespSII>
-   <rut>?</rut>
-   <dv>?</dv>
-   <pass>?</pass>
-   <rutDte>?</rutDte>
-   <tipodte>?</tipodte>
-   <folio>?</folio>
-   <accion>?</accion>
-   <motivo>?</motivo>
+   <rut>76494269</rut>
+   <dv>8</dv>
+   <pass>????????</pass>
+   <rutDte>88888888-8</rutDte>
+   <tipodte>3</tipodte>
+   <folio>123456</folio>
+   <accion>1</accion>
+   <motivo></motivo>
 </sendRespSII>
 ```
 * **rut:** Rut empresa cliente ingefactura (en este caso es la empresa receptora del documento)  
