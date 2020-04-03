@@ -100,9 +100,9 @@ La nota de pedido TipoDTE 802
 }
 ```
 * **CdgResp:** Codigo de respuesta  del rest, indicado si fue correcto el envío o tuvo algún error.
-* **DscResp:** 
-* **TrackId:**
-* **numPedido:**
-* **Url:**
-* **Folio:**
-* **TipoDTE:**
+* **DscResp:** Descripcion de las respuesta, si
+* **TrackId:** Identificación del documento en Ingefactura (número único)
+* **numPedido:** Número enviado en el post por parte del cliente, el cual relaciona la numeración externa con la de Ingefactura
+* **Url:** Dirección en donde queda el pdf para descarga o visualización
+* **Folio:** Folio entregado por Ingefactura para el documento enviado, puede ser el mismo del `numPedido` dependiendo de la configuracion
+* **TipoDTE:** tipo de documento enviado
