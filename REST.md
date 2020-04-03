@@ -20,15 +20,15 @@ La dirección para el general es la siguiente:
 [https://www.develop.ingefactura.cl/wsRest/web/igf/{NombreEndpoint}](https://www.develop.ingefactura.cl/wsRest/web/igf/)  
 **NombreEndpoint** debe ser reemplazado por el método a utilizar. Estos serán detallados a continuación.
 
-# Notas de Pedido
-## Endpoint Notas de Pedido
+# Documento
+## Endpoint Documento (DteIgf)
 El siguiente es el enlace para realizar/consultar las notas de pedido:  
 [https://www.develop.ingefactura.cl/wsRest/web/igf/emision](https://www.develop.ingefactura.cl/wsRest/web/igf/emision)    
-_Proximamente "emision" será reeemplazado por notapedido o preventa_ 
+_Proximamente "emision" será reeemplazado por documento o preventa_ 
 
-## Estructura de una Nota de Pedido
+## Estructura de Documento
 
-La estructura es similar a la de un documento de Ingefactura, pero la diferenciamos debido a que esta tiene un foliaje realizado por ingefactura y no entregado por el Sii. 
+La estructura de un documento de Ingefactura puede ser en json/xml a continuación se muestra una estructura tipo:
 
 ```json
 {
@@ -83,7 +83,9 @@ La estructura es similar a la de un documento de Ingefactura, pero la diferencia
   }
 }
 ```
-## Post de una Nota de Pedido
+El caso anterior corresponde a una nota de pedido la cual se envía al endpoint
+
+## Respuesta del Post de un Documento
 
 ```json
 {
