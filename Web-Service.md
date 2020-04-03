@@ -3,10 +3,10 @@
 Este metodo del webservice wsDte tiene la finalidad de mostrar una lista de los documentos que no se han sido requeridos o descargados por clientes externos. Los parametros que solicita este web service son los siguientes:
 ```xml
 <getListaDoc>
-   <rut></rut> <!–Rut de la empresa o cliente ingefactura ->
-   <dv></dv> <!–Digito Verificador de la empresa o cliente ingefactura->
-   <token></token> <!–Token proporcionado por el Ingefactura ->
-   <compra_venta></compra_venta> <!– "compra" o "venta", parametro de peticion de documentos de compra o de venta ->
+   <rut>76494269</rut> <!–Rut de la empresa o cliente ingefactura ->
+   <dv>8</dv> <!–Digito Verificador de la empresa o cliente ingefactura->
+   <token>??????</token> <!–Token proporcionado por el Ingefactura ->
+   <compra_venta>venta</compra_venta> <!– "compra" o "venta", parametro de peticion de documentos de compra o de venta ->
 </getListaDoc>
 ```  
 La respuesta de este web service es la siguiente
