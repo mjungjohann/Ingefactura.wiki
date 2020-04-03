@@ -118,3 +118,20 @@ Este meotodo devuelve el documento completo (XML) para su descarga y procesamien
 	</Documento>
 </DTE>
 ```
+## getPdfbyId
+Este metódo entrega el pdf en formato Base64 del documento seleccionado segun la id en ingefactura
+```xml
+<getPdfbyId>
+   <rut>?</rut>
+   <dv>?</dv>
+   <token>?</token>
+   <id>?</id>
+</getPdfbyId>
+``` 
+
+* **rut:** rut del cliente ingefactura (usuario)
+* **dv:** digito verificador del rut cliente ingefactura
+* **token:** token/password entregada por ingefactura única por cliente
+* **id:** id del documento en ingefactura el cual se quiere solicitar su pdf
+
+
