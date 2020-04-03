@@ -2,6 +2,29 @@ Se ha dispuesto esta API, de forma de REST, permitiendo acceder a métodos los c
 El rest puede funcionar con formato XML o JSON, cualquiera de los dos es aceptado por la api de ingefactura.
 Para realizar cambios entre Json y Xml puedes utilizar el softeare 
 
+# Generalidades del Rest de Ingefactura
+Las peticiones son Http Rest por lo que se debe especificar el método que se va a utilizar, los cuales pueden ser los siguiuentes
+
+**GET** -->para obtener información de un recurso.  
+**POST**--> para crear un recurso.  
+**PUT**--> para modificar un recurso.  
+**DELETE**-->para eliminar un recurso.  
+
+A lo anterior se debe sumar las siguientes cabeceras, las cuales son necesarías para realizar la petición:
+```curl
+store-code:"tuCodigoDeTienda"
+Authorization:"tuCodigoDeAutorizacion"
+```
+# Endpoint General
+[https://www.develop.ingefactura.cl/wsRest/igf/{NombreEndpoint}](https://www.develop.ingefactura.cl/wsRest/igf/)
+
+El url y su endpoint es el siguiente
+[https://www.develop.ingefactura.cl/wsRest/igf/emision](https://www.develop.ingefactura.cl/wsRest/igf/emision)  
+_Proximamente "emision" será reeemplazado por notapedido o preventa_
+
+Se debe tener 
+
+
 # Notas de Pedido
 ## Estructura de una Nota de Pedido
 
