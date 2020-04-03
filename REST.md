@@ -83,7 +83,8 @@ La estructura de un documento de Ingefactura puede ser en json/xml a continuaci�
   }
 }
 ```
-El caso anterior corresponde a una nota de pedido la cual se envía al endpoint
+El caso anterior corresponde a una nota de pedido la cual se envía al endpoint de emision.
+La nota de pedido TipoDTE 802 
 
 ## Respuesta del Post de un Documento
 
