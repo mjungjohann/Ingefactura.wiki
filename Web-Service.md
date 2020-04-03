@@ -33,3 +33,75 @@ La respuesta de este web service es la siguiente
 * **rutEmisor:** rut emisor del documento
 * **tipodte:** tipo de documento segun tabla (i.e: 33, 34,61,52,...)
 * **folio:** folio del documento
+
+## getDocbyId
+Este meotodo devuelve el documento completo (XML) 
+
+```xml
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<DTE version="1.0">
+	<Documento ID="GD00473">
+		<Encabezado>
+			<IdDoc>
+				<TipoDTE>52</TipoDTE>
+				<Folio>473</Folio>
+				<FchEmis>2020-01-30</FchEmis>
+				<IndTraslado>5</IndTraslado>
+			</IdDoc>
+			<Emisor>
+				<RUTEmisor>76494269-8</RUTEmisor>
+				<RznSoc>INGEFACTURA LIMITADA</RznSoc>
+				<GiroEmis>VENTA AL POR MENOR DE COMPUTADORES, EQUI</GiroEmis>
+				<Acteco>474100</Acteco>
+				<DirOrigen>Santiago centro</DirOrigen>
+				<CmnaOrigen>Antártica</CmnaOrigen>
+				<CiudadOrigen>Antártica Chilena</CiudadOrigen>
+				<CdgVendedor>Usuario Test</CdgVendedor>
+			</Emisor>
+			<Receptor>
+				<RUTRecep>76494269-8</RUTRecep>
+				<RznSocRecep>INGEFACTURA LIMITADA</RznSocRecep>
+				<GiroRecep>VENTA AL POR MENOR DE COMPUTADORES, EQUI</GiroRecep>
+				<DirRecep>Santiago Centro 1</DirRecep>
+				<CmnaRecep>Antártica</CmnaRecep>
+				<CiudadRecep>Antártica Chilena</CiudadRecep>
+			</Receptor>
+			<Totales>
+				<TasaIVA>19.0</TasaIVA>
+				<MntTotal>0</MntTotal>
+			</Totales>
+		</Encabezado>
+		<Detalle>
+			<NroLinDet>1</NroLinDet>
+			<CdgItem>
+				<TpoCodigo>EAN</TpoCodigo>
+				<VlrCodigo>123456796</VlrCodigo>
+			</CdgItem>
+			<NmbItem>Fanta Retornable 1LT</NmbItem>
+			<QtyItem>10</QtyItem>
+			<MontoItem>0</MontoItem>
+		</Detalle>
+		<Referencia>
+			<NroLinRef>1</NroLinRef>
+			<TpoDocRef>802</TpoDocRef>
+			<FolioRef>6005</FolioRef>
+			<FchRef>2020-01-30</FchRef>
+			<RazonRef>Según Nota de Pedido 6005</RazonRef>
+		</Referencia>
+		<TED version="1.0">
+			<DD>
+				<RE>76494269-8</RE>
+				<TD>52</TD>
+				<F>473</F>
+				<FE>2020-01-30</FE>
+				<RR>76494269-8</RR>
+				<RSR>INGEFACTURA LIMITADA</RSR>
+				<MNT>0</MNT>
+				<IT1>Fanta Retornable 1LT</IT1>
+				<TSTED>2020-01-30T12:10:21</TSTED>
+			</DD>
+		</TED>
+		<TmstFirma>2020-01-30T12:10:21</TmstFirma>
+	</Documento>
+</DTE>
+```
