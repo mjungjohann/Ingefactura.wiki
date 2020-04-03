@@ -99,3 +99,10 @@ La nota de pedido TipoDTE 802
 "TipoDTE": 802
 }
 ```
+* **CdgResp:** Codigo de respuesta  del rest, indicado si fue correcto el envío o tuvo algún error.
+* **DscResp:** 
+* **TrackId:**
+* **numPedido:**
+* **Url:**
+* **Folio:**
+* **TipoDTE:**
